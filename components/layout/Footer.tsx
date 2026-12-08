@@ -129,7 +129,7 @@ export default function Footer() {
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-navy-border pt-8 sm:flex-row">
           <p className="text-sm text-ink-faint">
-            © {new Date().getFullYear()} SaniForge. All rights reserved.
+            © {new Date().getFullYear()} SaniForge Studio. All rights reserved.
           </p>
           <a
             href={site.growminionUrl}

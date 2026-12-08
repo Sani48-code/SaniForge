@@ -65,11 +65,11 @@ export function websiteSchema(): Json {
     "@type": "WebSite",
     "@id": WEBSITE_ID,
     name: SITE_NAME,
-    alternateName: ["Sani Forge"],
+    alternateName: ["SaniForge Studio"],
     url: HOME_URL,
     inLanguage: "en",
     description:
-      "SaniForge: web development, SEO content and n8n automation company.",
+      "SaniForge Studio: web development, SEO content and n8n automation company.",
     publisher: { "@id": ORGANIZATION_ID },
     author: { "@id": PERSON_ID },
   };
@@ -85,7 +85,7 @@ export function organizationSchema(): Json {
     "@type": "ProfessionalService",
     "@id": BUSINESS_ID,
     name: SITE_NAME,
-    alternateName: ["Sani Forge"],
+    alternateName: ["SaniForge Studio"],
     url: HOME_URL,
     description:
       "SaniForge is a web development, SEO content and n8n automation company helping US law firms and local businesses turn visitors into booked calls.",
