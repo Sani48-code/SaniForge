@@ -50,7 +50,7 @@ export const builtProducts: BuiltProduct[] = [
     ],
     stack: ["React", "TypeScript", "Node.js", "Express.js", "SQL", "REST API", "JWT", "Real-time", "Tailwind CSS"],
     accent: "#38BDF8",
-    seoTitle: "MinionHR: HR & Team Management Platform, Built by DeployHobe",
+    seoTitle: "MinionHR: HR & Team Management Tool by Abdul Kaiyum Sani",
     seoDescription:
       "MinionHR is an HR and team operations platform for attendance, leave, projects and performance. Built by Abdul Kaiyum Sani, founder of DeployHobe, for GrowMinion.",
   },
@@ -76,7 +76,7 @@ export const builtProducts: BuiltProduct[] = [
     ],
     stack: ["React", "TypeScript", "Node.js", "Express.js", "SQL", "REST API", "Maps", "JWT", "Tailwind CSS"],
     accent: "#FBBF24",
-    seoTitle: "RankDominator: Local SEO GeoGrid Rank Tracker, Built by DeployHobe",
+    seoTitle: "RankDominator: GeoGrid Rank Tracker by Abdul Kaiyum Sani",
     seoDescription:
       "RankDominator tracks local Google rankings block by block on a GeoGrid, with white-label reports. Built by Abdul Kaiyum Sani, founder of DeployHobe, for GrowMinion.",
   },
@@ -102,7 +102,7 @@ export const builtProducts: BuiltProduct[] = [
     ],
     stack: ["React", "TypeScript", "Node.js", "Express.js", "SQL", "REST API", "AI", "WordPress API", "Tailwind CSS"],
     accent: "#A78BFA",
-    seoTitle: "CraftMinion: AI Local SEO Content Engine, Built by DeployHobe",
+    seoTitle: "CraftMinion: AI Local SEO Content Tool by Abdul Kaiyum Sani",
     seoDescription:
       "CraftMinion writes local SEO location and service pages and publishes them to WordPress. Built by Abdul Kaiyum Sani, founder of DeployHobe, for GrowMinion.",
   },
