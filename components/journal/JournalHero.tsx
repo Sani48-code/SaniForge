@@ -16,7 +16,7 @@ export default function JournalHero({ latest }: { latest?: PostSummary }) {
       <div className="container-px mx-auto grid max-w-[1240px] items-center gap-12 lg:grid-cols-[1.05fr_1fr]">
         <Reveal>
           <p className="inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.22em] text-sv-goldtext">
-            <span className="h-0.5 w-8 rounded bg-jn-gold" /> The SaniForge Journal
+            <span className="h-0.5 w-8 rounded bg-jn-gold" /> The DeployHobe Journal
           </p>
           <h1 className="mt-6 font-display text-5xl font-extrabold leading-[1.04] tracking-tight text-sv-navy sm:text-6xl xl:text-[4.5rem]">
             Real Experience. Practical Insights.{" "}

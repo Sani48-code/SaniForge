@@ -12,7 +12,7 @@ export default async function Image({ params }: { params: { slug: string } }) {
   if (designed) return renderOgFromFile(designed);
   return renderOgCard({
     eyebrow: post ? `Blog · ${post.category}` : "Blog",
-    title: post?.title ?? "SaniForge Journal",
+    title: post?.title ?? "DeployHobe Journal",
     subtitle: post?.excerpt,
   });
 }

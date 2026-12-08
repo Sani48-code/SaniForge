@@ -42,7 +42,7 @@ export function JourneySection() {
           <div className="flex items-center gap-4">
             <Image src="/images/growminion-mark.png" alt="Growminion logo" width={44} height={44} className="h-11 w-auto" />
             <span aria-hidden="true" className="text-xl text-sv-goldtext">+</span>
-            <Image src="/images/saniforge-mark.png" alt="SaniForge logo" width={44} height={44} className="h-11 w-auto" />
+            <Image src="/images/deployhobe-mark.png" alt="DeployHobe logo" width={44} height={44} className="h-11 w-auto" />
           </div>
           <h2 className="mt-6 font-display text-4xl font-extrabold leading-[1.08] tracking-tight text-sv-navy sm:text-5xl xl:text-6xl text-balance">
             From Understanding <span className="text-sv-blue">Words</span> to Engineering{" "}

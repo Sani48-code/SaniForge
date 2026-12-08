@@ -25,9 +25,9 @@ import { GrowMinionLink, linkifyGrowMinion } from "@/lib/linkify-growminion";
 const PATH = "/about";
 
 export const metadata: Metadata = buildMetadata({
-  title: "About SaniForge: Web Development & Automation Company",
+  title: "About DeployHobe: Web Development & Automation Company",
   description:
-    "SaniForge is a digital engineering and automation company founded in 2023: websites, custom SaaS, SEO content and n8n automation, built as one connected system.",
+    "DeployHobe is a digital engineering and automation company founded in 2023: websites, custom SaaS, SEO content and n8n automation, built as one connected system.",
   path: PATH,
   type: "profile",
   absoluteTitle: true,
@@ -116,7 +116,7 @@ const journey = [
     badgeBg: "bg-violet-600",
     period: "2023–2024",
     periodColor: "text-violet-600",
-    title: "Building SaniForge",
+    title: "Building DeployHobe",
     text: "Expanded into web development and business automation, and moved into engineering as a GrowMinion core team member.",
     img: "/images/experience/promoted-to-engineer.png",
     alt: "Promoted to engineer as a GrowMinion core team member",
@@ -129,7 +129,7 @@ const journey = [
     title: "Engineering What's Next",
     text: "Advanced into SaaS development, intelligent automation and connected business solutions.",
     img: "/images/experience/showed-engineer-mindset.png",
-    alt: "Engineering SaaS and automation at SaniForge",
+    alt: "Engineering SaaS and automation at DeployHobe",
   },
 ];
 
@@ -164,7 +164,7 @@ const capabilities = [
     tags: "Next.js · Core Web Vitals · SEO-ready structure",
     href: "/services/web-development",
     img: "/images/about/web-saniforge-site.jpg",
-    alt: "The SaniForge website running on a laptop",
+    alt: "The DeployHobe website running on a laptop",
     badge: "Under 2s on mobile",
     accent: "text-sky-300",
     border: "border-sky-400/25 hover:border-sky-400/60",
@@ -222,7 +222,7 @@ export default function AboutPage() {
         <div className="relative aspect-[16/10] w-full lg:absolute lg:inset-y-0 lg:left-0 lg:aspect-auto lg:w-[54%] xl:w-[56%] 2xl:w-[60%]">
           <Image
             src="/images/about-hero-founder.jpg"
-            alt={`${AUTHOR_NAME}, founder of SaniForge, reviewing a project on a tablet`}
+            alt={`${AUTHOR_NAME}, founder of DeployHobe, reviewing a project on a tablet`}
             fill
             priority
             sizes="(min-width: 1024px) 56vw, 100vw"
@@ -235,14 +235,14 @@ export default function AboutPage() {
         <div className="container-px relative mx-auto max-w-[1200px] pb-10 lg:max-w-none lg:pb-12 lg:pl-10 lg:pr-8 lg:pt-14 xl:pr-12 2xl:pr-16">
           <div className="-mt-10 lg:ml-auto lg:mt-0 lg:w-[40%] lg:max-w-[600px]">
             <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 py-1 pl-1 pr-3 text-xs text-white/75 backdrop-blur">
-              <span className="rounded-full bg-gradient-to-r from-blue-500 to-violet-500 px-2.5 py-0.5 font-semibold text-white">About SaniForge</span>
+              <span className="rounded-full bg-gradient-to-r from-blue-500 to-violet-500 px-2.5 py-0.5 font-semibold text-white">About DeployHobe</span>
               Digital engineering &amp; automation
             </p>
             <h1 className="mt-5 font-display text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl lg:text-[52px] xl:text-[60px]">
               We Build the Technology <span className={GRADIENT_TEXT}>Behind Better Businesses.</span>
             </h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg">
-              SaniForge is a digital engineering and automation company. High-performance websites, custom SaaS platforms, SEO and intelligent
+              DeployHobe (formerly SaniForge) is a digital engineering and automation company. High-performance websites, custom SaaS platforms, SEO and intelligent
               automation, built as one connected system so your business works smarter and grows further.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -329,7 +329,7 @@ export default function AboutPage() {
                 Businesses shouldn&apos;t need five disconnected vendors to succeed online.
               </h2>
               <p className="mt-5 text-base leading-relaxed text-slate-600 sm:text-lg">
-                SaniForge brings web development, software engineering, SEO and business automation together into connected systems. The site,
+                DeployHobe brings web development, software engineering, SEO and business automation together into connected systems. The site,
                 the content and the follow-up are planned as one, so nothing gets lost between them and every part keeps creating value after
                 launch.
               </p>
@@ -381,14 +381,14 @@ export default function AboutPage() {
                 Results You <span className={GRADIENT_TEXT}>Can Check</span>
               </h2>
             </div>
-            <p className="max-w-xs text-sm text-white/60">Every number below comes from a published SaniForge case study.</p>
+            <p className="max-w-xs text-sm text-white/60">Every number below comes from a published DeployHobe case study.</p>
           </div>
 
           <Reveal className="mt-10">
             <div className="rounded-3xl border border-white/10 bg-gradient-to-b from-[#10162E] to-[#0B1022] p-5 shadow-[0_40px_80px_-40px_rgba(59,130,246,0.45)] sm:p-7">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div className="flex items-center gap-3">
-                  <Image src="/images/saniforge-mark.png" alt="" width={32} height={32} className="h-8 w-8" />
+                  <Image src="/images/deployhobe-mark.png" alt="" width={32} height={32} className="h-8 w-8" />
                   <div>
                     <p className="font-display font-bold">Client results</p>
                     <p className="text-xs text-white/55">Law firm SEO, lead automation and a local website redesign</p>
@@ -503,7 +503,7 @@ export default function AboutPage() {
                   controls
                   preload="metadata"
                   controlsList="nodownload"
-                  aria-label={`Intro video: ${AUTHOR_NAME}, founder of SaniForge`}
+                  aria-label={`Intro video: ${AUTHOR_NAME}, founder of DeployHobe`}
                 >
                   Your browser does not support the video tag.
                 </video>
@@ -529,10 +529,10 @@ export default function AboutPage() {
               Built With Vision. <span className={GRADIENT_TEXT}>Driven by Engineering.</span>
             </h2>
             <p className="mt-6 font-display text-xl font-bold">{AUTHOR_NAME}</p>
-            <p className="text-sm text-white/55">Founder &amp; Lead Engineer, SaniForge</p>
+            <p className="text-sm text-white/55">Founder &amp; Lead Engineer, DeployHobe</p>
             <p className="mt-5 leading-relaxed text-white/75">
               {linkifyGrowMinion(
-                "SaniForge was founded by Abdul Kaiyum Sani to make modern technology more accessible and useful for growing businesses. Combining full-stack development, SEO strategy, SaaS engineering and workflow automation, he focuses on solutions that create measurable business value. He is also a core team member at GrowMinion."
+                "DeployHobe was founded by Abdul Kaiyum Sani to make modern technology more accessible and useful for growing businesses. Combining full-stack development, SEO strategy, SaaS engineering and workflow automation, he focuses on solutions that create measurable business value. He is also a core team member at GrowMinion."
               )}
             </p>
             <ul className="mt-7 grid grid-cols-3 gap-3">
@@ -577,7 +577,7 @@ export default function AboutPage() {
             <div className="relative grid w-full grid-cols-3 gap-6">
               {journey.map((j) => (
                 <span key={j.title} className={`flex h-11 w-11 items-center justify-center rounded-full text-sm font-bold text-white ring-4 ring-white ${j.badgeBg}`}>
-                  {j.badge === "logo" ? <Image src="/images/saniforge-mark.png" alt="" width={28} height={28} className="h-7 w-7" /> : j.badge}
+                  {j.badge === "logo" ? <Image src="/images/deployhobe-mark.png" alt="" width={28} height={28} className="h-7 w-7" /> : j.badge}
                 </span>
               ))}
             </div>

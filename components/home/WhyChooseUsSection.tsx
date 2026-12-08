@@ -17,7 +17,7 @@ import { site } from "@/lib/data/site";
 import { linkifyGrowMinion } from "@/lib/linkify-growminion";
 
 /**
- * "Why businesses choose SaniForge". All text is visible in the DOM (no click-to-flip),
+ * "Why businesses choose DeployHobe". All text is visible in the DOM (no click-to-flip),
  * and every figure comes from a published case study or the site's own stats.
  */
 const usps = [
@@ -109,7 +109,7 @@ export default function WhyChooseUsSection() {
             <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-tr from-[#D600A5] to-[#FF2EB9] text-white shadow-lg shadow-[#D600A5]/30">
               <Sparkles className="h-4 w-4" aria-hidden="true" />
             </span>
-            <span className="font-display text-lg sm:text-xl font-bold tracking-tight text-white">SaniForge</span>
+            <span className="font-display text-lg sm:text-xl font-bold tracking-tight text-white">DeployHobe</span>
           </div>
 
           <div className="flex flex-wrap items-center gap-6 text-xs sm:text-sm font-medium text-purple-200">
@@ -139,7 +139,7 @@ export default function WhyChooseUsSection() {
             id="why-choose-us-title"
             className="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.1]"
           >
-            Why businesses <span className="text-[#FF2EB9]">choose SaniForge</span>
+            Why businesses <span className="text-[#FF2EB9]">choose DeployHobe</span>
           </h2>
           <p className="mt-4 max-w-2xl text-sm sm:text-base leading-relaxed text-purple-100/90">
             Six reasons law firms, local businesses and agencies hire us, each backed by work you can check.

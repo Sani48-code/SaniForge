@@ -38,13 +38,13 @@ export const keywordPages: Record<KeywordSlug, KeywordPage> = {
     seo: {
       title: "n8n Developer for Law Firms & Local Businesses",
       description:
-        "Hire an n8n developer for lead routing, CRM automation and GoHighLevel integrations. SaniForge builds n8n workflows for US law firms and agencies.",
+        "Hire an n8n developer for lead routing, CRM automation and GoHighLevel integrations. DeployHobe builds n8n workflows for US law firms and agencies.",
     },
     hero: {
       eyebrow: "Hire an n8n developer",
       h1: "n8n Developer for Law Firms, Agencies and Local Businesses",
       intro: [
-        "SaniForge is an n8n development and automation company, founded by Abdul Kaiyum Sani, a GrowMinion core team member. We build n8n workflows that capture a lead the moment it arrives, route it to the right person, update your CRM and send a useful reply, so no enquiry waits in an inbox overnight.",
+        "DeployHobe is an n8n development and automation company, founded by Abdul Kaiyum Sani, a GrowMinion core team member. We build n8n workflows that capture a lead the moment it arrives, route it to the right person, update your CRM and send a useful reply, so no enquiry waits in an inbox overnight.",
         "Most of our automation work is for law firms, agencies and local service businesses in the US, where a slow reply usually means the lead calls the next firm on the list.",
       ],
       proof: [
@@ -170,7 +170,7 @@ export const keywordPages: Record<KeywordSlug, KeywordPage> = {
       eyebrow: "Full-stack dev",
       h1: "Full-Stack Developer for Fast Websites, Web Apps and SaaS",
       intro: [
-        "SaniForge is a full-stack development company working with the MERN stack, TypeScript and Next.js. We build the whole product ourselves: the interface your visitors use, the API behind it and the database that stores it, so nothing falls into the gap between a front-end and a back-end contractor.",
+        "DeployHobe is a full-stack development company working with the MERN stack, TypeScript and Next.js. We build the whole product ourselves: the interface your visitors use, the API behind it and the database that stores it, so nothing falls into the gap between a front-end and a back-end contractor.",
         "Our founder, Abdul Kaiyum Sani, is a CSE student, so the fundamentals are solid: data structures, databases, networking and system design. As a GrowMinion core team member he has helped build three SaaS products in code, and for clients we build business websites that load fast, rank and turn visitors into enquiries.",
       ],
       proof: [
@@ -286,13 +286,13 @@ export const keywordPages: Record<KeywordSlug, KeywordPage> = {
     seo: {
       title: "Growth Engineer for Law Firms & Local Businesses",
       description:
-        "What a growth engineer does, and how SaniForge combines SEO content, n8n automation and conversion-focused websites to get US businesses more calls.",
+        "What a growth engineer does, and how DeployHobe combines SEO content, n8n automation and conversion-focused websites to get US businesses more calls.",
     },
     hero: {
       eyebrow: "Growth engineer",
       h1: "Growth Engineer for SEO, Automation and Conversion",
       intro: [
-        "A growth engineer works on the whole path from a search result to a signed client, with the technical skills to change any part of it. That is the job SaniForge does for law firms and local businesses across the US.",
+        "A growth engineer works on the whole path from a search result to a signed client, with the technical skills to change any part of it. That is the job DeployHobe does for law firms and local businesses across the US.",
         "We write the content that brings in the right visitors, build the pages that turn them into enquiries and automate the follow-up so none of them go cold. Because one team owns all three, nothing gets lost between a writer, a developer and an automation contractor.",
       ],
       proof: [

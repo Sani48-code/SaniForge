@@ -343,7 +343,7 @@ export default function Hero() {
             <div className="relative z-20 flex items-end justify-center lg:justify-end overflow-visible">
               <Image
                 src="/images/heo-main.png"
-                alt="Abdul Kaiyum Sani, founder of SaniForge"
+                alt="Abdul Kaiyum Sani, founder of DeployHobe"
                 width={680}
                 height={884}
                 priority

@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   authors: [{ name: site.name, url: site.url }],
   creator: site.name,
   publisher: site.name,
-  keywords: ["SaniForge", "web development company", "n8n automation", "n8n developer", "full-stack development", "GoHighLevel", "SEO copywriting"],
+  keywords: ["DeployHobe", "web development company", "n8n automation", "n8n developer", "full-stack development", "GoHighLevel", "SEO copywriting"],
   // Preview deployments are never indexed (see lib/site.ts and next.config.mjs).
   robots: IS_INDEXABLE
     ? {

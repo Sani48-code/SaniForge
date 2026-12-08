@@ -15,7 +15,7 @@ const PATH = "/who-we-help";
 export const metadata: Metadata = buildMetadata({
   title: "Who We Help: Law Firms, Home Services, Real Estate & SaaS",
   description:
-    "SaniForge builds websites, SEO content, automation and custom software for law firms, home service companies, real estate teams and SaaS startups.",
+    "DeployHobe builds websites, SEO content, automation and custom software for law firms, home service companies, real estate teams and SaaS startups.",
   path: PATH,
 });
 

@@ -4,10 +4,10 @@ export const site = {
   name: SITE_NAME,
   founder: AUTHOR_NAME,
   authorRole: AUTHOR_ROLE,
-  // Homepage title. Leads with the brand so Google associates the site name with "SaniForge".
-  title: "SaniForge | Web Development, SEO & n8n Automation Company",
+  // Homepage title. Leads with the brand so Google associates the site name with "DeployHobe".
+  title: "DeployHobe | Web Development, SEO & n8n Automation Company",
   description:
-    "SaniForge is a web development, SEO content and n8n automation company helping US law firms and local businesses turn visitors into booked calls.",
+    "DeployHobe is a web development, SEO content and n8n automation company helping US law firms and local businesses turn visitors into booked calls.",
   // Canonical origin; see lib/site.ts.
   url: SITE_URL,
   email: "contact.sani@proton.me",

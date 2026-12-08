@@ -61,7 +61,7 @@ const productProof = (title: string, text: string, img: string, alt: string, hre
 });
 
 const generalVetting = (what: string): string[] => [
-  `Hiring for ${what} is risky when you cannot tell who actually does the work. Everything on our services is done by the SaniForge team, led by our founder. We do not hand projects to unvetted subcontractors or pass them to junior staff.`,
+  `Hiring for ${what} is risky when you cannot tell who actually does the work. Everything on our services is done by the DeployHobe team, led by our founder. We do not hand projects to unvetted subcontractors or pass them to junior staff.`,
   "We review our own work before it reaches you, and we explain our decisions in plain language so you can judge them. If something is outside what we do well, we will say so and suggest a better option.",
 ];
 

@@ -14,7 +14,8 @@ export const navItems: NavItem[] = [
 /** The "Work" dropdown merges the two portfolio pages. */
 export const workLinks: (NavItem & { description: string })[] = [
   { label: "Case Studies", href: "/case-studies", description: "Real projects with before and after numbers" },
-  { label: "Projects", href: "/projects", description: "SaaS products, web apps and writing samples" },
+  { label: "Products", href: "/products", description: "MinionHR, RankDominator and CraftMinion" },
+  { label: "Projects", href: "/projects", description: "Web apps and writing samples" },
 ];
 
 /** Personal "hire us" landing pages (see lib/data/keyword-pages.ts). */
@@ -27,7 +28,7 @@ export const hireLinks: NavItem[] = [
 export const footerLinks = {
   pages: [
     { label: "Home", href: "/" },
-    { label: "About SaniForge", href: "/about" },
+    { label: "About DeployHobe", href: "/about" },
     { label: "Services", href: "/services" },
     { label: "Projects", href: "/projects" },
     { label: "Case Studies", href: "/case-studies" },

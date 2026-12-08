@@ -12,7 +12,7 @@ export const DEFAULT_OG_IMAGE: SeoImage = {
 };
 
 type BuildMetadataInput = {
-  /** Page title without the brand; the root template appends " | SaniForge". */
+  /** Page title without the brand; the root template appends " | DeployHobe". */
   title: string;
   description: string;
   /** Site-relative path, e.g. "/blog". Used for the canonical and og:url. */
@@ -26,7 +26,7 @@ type BuildMetadataInput = {
    */
   image?: SeoImage | null;
   type?: "website" | "article" | "profile";
-  /** Set when the title must not get the " | SaniForge" suffix (e.g. it is already long enough). */
+  /** Set when the title must not get the " | DeployHobe" suffix (e.g. it is already long enough). */
   absoluteTitle?: boolean;
   keywords?: string[];
   article?: { publishedTime?: string; modifiedTime?: string; section?: string; tags?: string[] };

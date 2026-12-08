@@ -24,7 +24,7 @@ export default function AuthorBio() {
         </div>
         <p className="mt-2 text-sm leading-relaxed text-slate-600">
           {linkifyGrowMinion(
-            "Founder of SaniForge and a full-stack developer and core team member at GrowMinion. SaniForge builds fast websites, SEO content that ranks and n8n automations for US law firms and local businesses."
+            "Founder of DeployHobe and a full-stack developer and core team member at GrowMinion. DeployHobe builds fast websites, SEO content that ranks and n8n automations for US law firms and local businesses."
           )}
         </p>
       </div>

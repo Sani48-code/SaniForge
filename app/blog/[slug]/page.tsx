@@ -365,7 +365,7 @@ export default async function BlogPostPage({
 
             {/* High-Converting Bottom Strategy Call Banner */}
             <div className="mt-16 rounded-3xl border border-blue-200/90 bg-gradient-to-br from-blue-50/70 via-indigo-50/40 to-white p-8 sm:p-12 text-center shadow-lg shadow-blue-500/5">
-              <span className="text-sm font-semibold text-blue-700">Work with SaniForge</span>
+              <span className="text-sm font-semibold text-blue-700">Work with DeployHobe</span>
               <h3 className="mt-4 font-display text-3xl sm:text-4xl font-bold text-slate-900 text-balance">
                 Need help applying this to your business?
               </h3>
@@ -404,7 +404,7 @@ export default async function BlogPostPage({
                   </div>
                   <p className="mt-4 text-xs font-semibold uppercase tracking-wider text-blue-600">Written by</p>
                   <p className="mt-1 font-display text-xl font-extrabold text-slate-900">{site.founder}</p>
-                  <p className="text-sm text-slate-500">Founder, SaniForge</p>
+                  <p className="text-sm text-slate-500">Founder, DeployHobe</p>
                   <p className="mt-4 text-sm leading-relaxed text-slate-600">
                     Builds fast websites, SEO content and n8n automations for US law firms and local businesses. Core team member at GrowMinion.
                   </p>

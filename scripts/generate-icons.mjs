@@ -3,7 +3,7 @@
  *
  *   node scripts/generate-icons.mjs
  *
- * Source: public/images/saniforge-mark.png
+ * Source: public/images/deployhobe-icon.png
  * Output:
  *   app/favicon.ico        16, 32, 48 (PNG frames in an ICO container)
  *   app/icon.png           512x512  (Next.js serves it at /icon.png and emits <link rel="icon">)
@@ -19,10 +19,10 @@ import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const SOURCE = path.join(root, "public/images/saniforge-mark.png");
+const SOURCE = path.join(root, "public/images/deployhobe-icon.png");
 const BACKGROUND = { r: 255, g: 255, b: 255, alpha: 1 };
 // Share of the canvas left empty on each side.
-const PADDING = 0.1;
+const PADDING = 0.04;
 
 async function renderIcon(size) {
   const inner = Math.round(size * (1 - PADDING * 2));

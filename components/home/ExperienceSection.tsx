@@ -46,12 +46,12 @@ const roles: Role[] = [
   {
     period: "2023 — Present",
     badge: "Personal Practice",
-    org: "SaniForge",
+    org: "DeployHobe",
     title: "Founder & Lead Digital Craftsman",
     description:
       "Personal practice covering bespoke web development, high-ranking SEO copywriting, and custom business automations for companies across the US.",
     tags: ["Web Engineering", "SEO Architecture", "Workflow Automations"],
-    logo: "/images/saniforge-mark.png",
+    logo: "/images/deployhobe-mark.png",
     dateImage: "/images/experience/timeline-agency.jpg",
     dateImageAlt: "Digital agency and client solutions workstation",
     image: "/images/experience/code-practice.jpg",

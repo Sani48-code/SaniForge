@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { Linkedin, Phone, ArrowRight, ChevronDown, Trophy, FolderKanban } from "lucide-react";
+import { Linkedin, Phone, ArrowRight, ChevronDown, Trophy, FolderKanban, Rocket } from "lucide-react";
 import { usePathname } from "next/navigation";
 import { navItems, workLinks } from "@/lib/data/nav";
 import ServiceIcon from "@/components/services/ServiceIcon";
@@ -36,8 +36,8 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 border-b border-slate-200 bg-white text-slate-900 shadow-[0_1px_12px_rgba(15,23,42,0.06)] transition-colors">
       <div className="container-px mx-auto flex h-[72px] max-w-[1240px] items-center justify-between">
         {/* Logo is the home link */}
-        <Link href="/" onClick={handleHomeClick} aria-label="SaniForge home" className="flex shrink-0 items-center gap-2.5">
-          <Image src="/images/saniforge-logo-full.png" alt="SaniForge" width={900} height={256} priority className="h-11 w-auto" />
+        <Link href="/" onClick={handleHomeClick} aria-label="DeployHobe home" className="flex shrink-0 items-center gap-2.5">
+          <Image src="/images/deployhobe-logo-light.png" alt="DeployHobe" width={1239} height={256} priority className="h-10 w-auto" />
         </Link>
 
         {/* Center nav: Services and Work open dropdowns; the logo is the link home. */}
@@ -110,7 +110,7 @@ export default function Navbar() {
             <div className="invisible absolute left-1/2 top-full z-50 w-80 -translate-x-1/2 pt-4 opacity-0 transition-all group-hover/work:visible group-hover/work:opacity-100 group-focus-within/work:visible group-focus-within/work:opacity-100">
               <div className="rounded-2xl border border-slate-200 bg-white p-2 shadow-2xl ring-1 ring-slate-900/5">
                 {workLinks.map((w, i) => {
-                  const Icon = i === 0 ? Trophy : FolderKanban;
+                  const Icon = i === 0 ? Trophy : i === 1 ? Rocket : FolderKanban;
                   const on = pathname.startsWith(w.href);
                   return (
                     <Link

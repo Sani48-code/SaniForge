@@ -29,7 +29,7 @@ import { industryIcons } from "@/components/who-we-help/icons";
 export const metadata: Metadata = buildMetadata({
   title: "Case Studies: Websites, SEO Content & Automation Results",
   description:
-    "Real SaniForge projects with real numbers: law firm SEO pages, AI content automation, lead pipelines, website redesigns and SaaS landing pages.",
+    "Real DeployHobe projects with real numbers: law firm SEO pages, AI content automation, lead pipelines, website redesigns and SaaS landing pages.",
   path: "/case-studies",
 });
 
@@ -80,7 +80,7 @@ export default function CaseStudiesPage() {
     {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
-      name: "SaniForge case studies",
+      name: "DeployHobe case studies",
       url: `${site.url}/case-studies`,
       hasPart: studies.map((s) => ({
         "@type": "Article",

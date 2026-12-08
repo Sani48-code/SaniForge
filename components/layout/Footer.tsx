@@ -21,7 +21,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-5">
           <div>
             <Link href="/" className="flex items-center gap-3">
-              <Image src="/images/saniforge-logo-full.png" alt="SaniForge" width={900} height={256} className="h-12 w-auto" />
+              <Image src={light ? "/images/deployhobe-logo-light.png" : "/images/deployhobe-logo-dark.png"} alt="DeployHobe" width={1239} height={256} className="h-11 w-auto" />
 
             </Link>
             <p className="mt-4 max-w-xs text-base leading-relaxed text-ink-muted">
@@ -129,13 +129,13 @@ export default function Footer() {
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-navy-border pt-8 sm:flex-row">
           <p className="text-sm text-ink-faint">
-            © {new Date().getFullYear()} SaniForge Studio. All rights reserved.
+            © {new Date().getFullYear()} DeployHobe. All rights reserved.
           </p>
           <a
             href={site.growminionUrl}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="SaniForge is part of GrowMinion (opens growminion.com)"
+            aria-label="DeployHobe is part of GrowMinion (opens growminion.com)"
             className="group inline-flex items-center gap-4 rounded-2xl border border-white/10 bg-[#0B0F17] py-2.5 pl-5 pr-4 shadow-[0_8px_30px_-12px_rgba(245,217,10,0.35)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#F5D90A]/60 hover:shadow-[0_12px_36px_-10px_rgba(245,217,10,0.55)]"
           >
             <span className="font-mono text-[11px] uppercase leading-tight tracking-[0.18em] text-white/60">

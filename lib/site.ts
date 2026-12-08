@@ -11,11 +11,11 @@ const DEFAULT_SITE_URL = "https://www.saniforge.space";
 // `||` rather than `??` so an empty NEXT_PUBLIC_SITE_URL= line in an env file falls back too.
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || DEFAULT_SITE_URL).replace(/\/+$/, "");
 
-export const SITE_NAME = "SaniForge";
+export const SITE_NAME = "DeployHobe";
 export const AUTHOR_NAME = "Abdul Kaiyum Sani";
 export const AUTHOR_ROLE = "n8n Developer, Full-Stack Developer & Growth Engineer";
 
-/** SaniForge company pages: shown on the site and used for the business/organization schema. */
+/** DeployHobe company pages: shown on the site and used for the business/organization schema. */
 export const SOCIAL_LINKS = {
   linkedin: "https://www.linkedin.com/company/144167556/",
   github: "https://github.com/Sani48-code",
@@ -33,7 +33,7 @@ export const PERSONAL_LINKS = {
  * Last meaningful edit to the static pages (home, services, projects, booking).
  * Bump this when their content changes so the sitemap's lastModified stays honest.
  */
-export const STATIC_CONTENT_UPDATED = "2026-10-16";
+export const STATIC_CONTENT_UPDATED = "2026-12-08";
 
 /** Timezone used when a content date has no time of its own (Asia/Dhaka, no DST). */
 export const SITE_TZ_OFFSET = "+06:00";

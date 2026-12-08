@@ -21,7 +21,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "Full-stack development, n8n automation, GoHighLevel lead generation, SaaS, copywriting and SEO content from one growth engineer, built for US businesses.",
   path: "/services",
-  socialTitle: "SaniForge Services: Digital Solutions That Help Businesses Grow",
+  socialTitle: "DeployHobe Services: Digital Solutions That Help Businesses Grow",
   socialDescription:
     "Websites, SaaS platforms, automation workflows and SEO-driven content built with thoughtful engineering.",
 });
@@ -31,7 +31,7 @@ export default function ServicesPage() {
     {
       "@context": "https://schema.org",
       "@type": "ItemList",
-      name: "SaniForge services",
+      name: "DeployHobe services",
       itemListElement: services.map((s, i) => ({
         "@type": "ListItem",
         position: i + 1,

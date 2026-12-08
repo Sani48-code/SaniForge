@@ -41,11 +41,11 @@ export default function AboutSection() {
           <FadeIn delay={0.1}>
             <p className="mt-6 max-w-xl text-base font-medium leading-relaxed text-[#1B2338] sm:text-lg [&_a]:!text-[#0B1A3D] [&_a]:!decoration-[#0B1A3D]/60">
               {linkifyGrowMinion(
-                "SaniForge was founded by Abdul Kaiyum Sani, a full-stack developer, n8n developer and growth engineer, and a core team member at GrowMinion. He's also a CSE student, so the fundamentals are solid: data structures, databases, networking and system design."
+                "DeployHobe was founded by Abdul Kaiyum Sani, a full-stack developer, n8n developer and growth engineer, and a core team member at GrowMinion. He's also a CSE student, so the fundamentals are solid: data structures, databases, networking and system design."
               )}
             </p>
             <p className="mt-4 max-w-xl text-base font-medium leading-relaxed text-[#1B2338] sm:text-lg [&_a]:!text-[#0B1A3D] [&_a]:!decoration-[#0B1A3D]/60">
-              Today, SaniForge ships client websites, n8n automations and AI-powered SaaS products for businesses across the US. As growth engineers, we tie every build to a number you care about: rankings, leads or booked calls.
+              Today, DeployHobe ships client websites, n8n automations and AI-powered SaaS products for businesses across the US. As growth engineers, we tie every build to a number you care about: rankings, leads or booked calls.
             </p>
           </FadeIn>
 

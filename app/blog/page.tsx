@@ -18,9 +18,9 @@ export const revalidate = 300;
 export const metadata: Metadata = buildMetadata({
   title: "Blog: Web Dev, n8n Automation and SEO Lessons",
   description:
-    "Notes from building websites, SaaS tools, automation workflows and SEO systems. Lessons, technical decisions and practical solutions from the SaniForge team.",
+    "Notes from building websites, SaaS tools, automation workflows and SEO systems. Lessons, technical decisions and practical solutions from the DeployHobe team.",
   path: "/blog",
-  socialTitle: "The SaniForge Journal",
+  socialTitle: "The DeployHobe Journal",
   socialDescription:
     "Real experience and practical insights from building websites, SaaS tools, automation workflows and SEO systems.",
 });
@@ -33,7 +33,7 @@ export default function BlogPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Blog",
-    name: "The SaniForge Journal",
+    name: "The DeployHobe Journal",
     url: `${site.url}/blog`,
     author: { "@id": PERSON_ID },
     publisher: { "@id": PERSON_ID },

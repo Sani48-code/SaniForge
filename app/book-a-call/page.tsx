@@ -9,9 +9,9 @@ import { site } from "@/lib/data/site";
 export const metadata: Metadata = buildMetadata({
   title: "Book a Free 30-Minute Call",
   description:
-    "Book a free 30-minute call with SaniForge to discuss your website, SEO content or n8n automation goals and the best way to move forward.",
+    "Book a free 30-minute call with DeployHobe to discuss your website, SEO content or n8n automation goals and the best way to move forward.",
   path: "/book-a-call",
-  socialTitle: "Book a Discovery Call | SaniForge",
+  socialTitle: "Book a Discovery Call | DeployHobe",
   socialDescription: "A 30-minute call to discuss your goals, requirements and next steps.",
 });
 
