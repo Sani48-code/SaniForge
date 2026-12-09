@@ -15,11 +15,11 @@ const legacyHost = process.env.LEGACY_HOST || "saniforge.vercel.app";
 const csp = [
   "default-src 'self'",
   // Google Tag Manager and the Google tags it loads (GA4, Ads) need their hosts allowed here.
-  `script-src 'self' 'unsafe-inline'${isProd ? "" : " 'unsafe-eval'"} https://www.googletagmanager.com https://*.googletagmanager.com https://*.google-analytics.com https://*.googleadservices.com https://googleads.g.doubleclick.net`,
+  `script-src 'self' 'unsafe-inline'${isProd ? "" : " 'unsafe-eval'"} https://www.googletagmanager.com https://*.googletagmanager.com https://*.google-analytics.com https://*.googleadservices.com https://googleads.g.doubleclick.net https://www.clarity.ms https://*.clarity.ms https://c.bing.com`,
   "style-src 'self' 'unsafe-inline' https://www.googletagmanager.com",
   "img-src 'self' data: blob: https:",
   "font-src 'self' data:",
-  "connect-src 'self' https://*.supabase.co wss://*.supabase.co https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://*.google.com https://pagead2.googlesyndication.com",
+  "connect-src 'self' https://*.supabase.co wss://*.supabase.co https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://*.google.com https://pagead2.googlesyndication.com https://*.clarity.ms https://c.bing.com",
   "media-src 'self'",
   "frame-src https://calendly.com https://www.googletagmanager.com https://td.doubleclick.net",
   "object-src 'none'",

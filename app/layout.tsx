@@ -9,6 +9,7 @@ import { IS_INDEXABLE } from "@/lib/site";
 import JsonLd from "@/components/seo/JsonLd";
 import { organizationSchema } from "@/lib/schema";
 import { GoogleTagManager, GoogleTagManagerNoScript } from "@/components/analytics/GoogleTagManager";
+import { MicrosoftClarity } from "@/components/analytics/MicrosoftClarity";
 
 const display = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -87,6 +88,7 @@ export default function RootLayout({
         {/* Tracking runs on the production deployment only, so previews don't pollute analytics. */}
         {IS_INDEXABLE && <GoogleTagManagerNoScript />}
         {IS_INDEXABLE && <GoogleTagManager />}
+        {IS_INDEXABLE && <MicrosoftClarity />}
         {/* The company entity on every page; WebSite on the homepage only (app/page.tsx). The founder (Person) is on /about. */}
         <JsonLd data={organizationSchema()} />
         <a
