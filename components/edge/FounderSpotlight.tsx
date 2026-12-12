@@ -69,6 +69,35 @@ export default function FounderSpotlight() {
             <a href={SOCIAL_LINKS.github} target="_blank" rel="me noopener" className="mt-3 inline-flex items-center gap-1.5 text-xs text-white/50 underline-offset-4 hover:text-white/80 hover:underline">
               <Github size={13} /> From his 2026 GitHub year in review
             </a>
+
+            {/* Certificates */}
+            <h3 className="mt-8 flex items-center gap-2 font-display text-base font-bold text-white/90">
+              <Award size={17} className="text-amber-300" aria-hidden /> Certifications
+            </h3>
+            <ul className="mt-4 grid gap-4 sm:grid-cols-2">
+              {credentials.map((c) => (
+                <li key={c.title} className="group overflow-hidden rounded-2xl border border-white/10 bg-[#0B1022]">
+                  <a href={c.img} target="_blank" rel="noopener" className="block">
+                    <div className="relative aspect-[16/10] overflow-hidden bg-white">
+                      <Image
+                        src={c.img}
+                        alt={`${c.title} certificate from ${c.issuer}, awarded to ${AUTHOR_NAME}`}
+                        fill
+                        sizes="(max-width: 640px) 100vw, 300px"
+                        className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+                      />
+                    </div>
+                    <div className="p-4">
+                      <p className="text-xs font-semibold text-amber-300">
+                        {c.issuer}, {c.year}
+                      </p>
+                      <p className="mt-1 font-display font-bold leading-snug">{c.title}</p>
+                    </div>
+                  </a>
+                </li>
+              ))}
+            </ul>
+
           </Reveal>
 
           {/* ---------- Right: story + academic proof ---------- */}
@@ -98,34 +127,6 @@ export default function FounderSpotlight() {
                 <p className="mt-2 text-sm text-white/55">Data structures, algorithms, databases, networking, operating systems and software engineering.</p>
               </div>
             </div>
-
-            {/* Certificates */}
-            <h3 className="mt-8 flex items-center gap-2 font-display text-base font-bold text-white/90">
-              <Award size={17} className="text-amber-300" aria-hidden /> Certifications
-            </h3>
-            <ul className="mt-4 grid gap-4 sm:grid-cols-2">
-              {credentials.map((c) => (
-                <li key={c.title} className="group overflow-hidden rounded-2xl border border-white/10 bg-[#0B1022]">
-                  <a href={c.img} target="_blank" rel="noopener" className="block">
-                    <div className="relative aspect-[16/10] overflow-hidden bg-white">
-                      <Image
-                        src={c.img}
-                        alt={`${c.title} certificate from ${c.issuer}, awarded to ${AUTHOR_NAME}`}
-                        fill
-                        sizes="(max-width: 640px) 100vw, 300px"
-                        className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
-                      />
-                    </div>
-                    <div className="p-4">
-                      <p className="text-xs font-semibold text-amber-300">
-                        {c.issuer}, {c.year}
-                      </p>
-                      <p className="mt-1 font-display font-bold leading-snug">{c.title}</p>
-                    </div>
-                  </a>
-                </li>
-              ))}
-            </ul>
 
             <div className="mt-8 flex flex-wrap gap-5 text-sm font-semibold text-sky-300">
               <a href={SOCIAL_LINKS.linkedin} rel="me noopener" target="_blank" className="inline-flex items-center gap-1.5 underline underline-offset-4 hover:text-sky-200">
