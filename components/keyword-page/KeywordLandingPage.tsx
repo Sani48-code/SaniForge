@@ -8,6 +8,7 @@ import { breadcrumbSchema, faqSchema } from "@/lib/schema";
 import { getCaseStudyBySlug } from "@/lib/mdx";
 import { site } from "@/lib/data/site";
 import type { KeywordPage, KeywordSlug } from "@/lib/data/keyword-pages";
+import EdgeBand from "@/components/edge/EdgeBand";
 import { linkifyGrowMinion } from "@/lib/linkify-growminion";
 
 const portraits: Record<KeywordSlug, { src: string; alt: string }> = {
@@ -244,6 +245,7 @@ export default function KeywordLandingPage({ page }: { page: KeywordPage }) {
           </div>
         </div>
       </section>
+      <EdgeBand variant="services" compact />
     </div>
   );
 }

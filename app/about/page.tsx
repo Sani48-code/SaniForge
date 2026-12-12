@@ -4,9 +4,6 @@ import Image from "next/image";
 import {
   ArrowRight,
   ArrowUpRight,
-  Facebook,
-  Github,
-  Linkedin,
   MessageSquare,
   Search,
   ShieldCheck,
@@ -18,16 +15,19 @@ import { buildMetadata } from "@/lib/seo";
 import JsonLd from "@/components/seo/JsonLd";
 import Reveal from "@/components/projects/Reveal";
 import { breadcrumbSchema, personSchema, ORGANIZATION_ID, WEBSITE_ID } from "@/lib/schema";
-import { SITE_URL, SITE_NAME, AUTHOR_NAME, SOCIAL_LINKS, absoluteUrl } from "@/lib/site";
+import { SITE_URL, SITE_NAME, AUTHOR_NAME, absoluteUrl } from "@/lib/site";
 import { site } from "@/lib/data/site";
-import { GrowMinionLink, linkifyGrowMinion } from "@/lib/linkify-growminion";
+import { linkifyGrowMinion } from "@/lib/linkify-growminion";
+import FounderSpotlight from "@/components/edge/FounderSpotlight";
+import IconMarquee from "@/components/edge/IconMarquee";
+import EdgeBand from "@/components/edge/EdgeBand";
 
 const PATH = "/about";
 
 export const metadata: Metadata = buildMetadata({
-  title: "About DeployHobe: Web Development & Automation Company",
+  title: "About DeployHobe: AI-Native Engineering Studio, Founded by a CSE Engineer",
   description:
-    "DeployHobe is a digital engineering and automation company founded in 2023: websites, custom SaaS, SEO content and n8n automation, built as one connected system.",
+    "DeployHobe is an AI-native engineering studio founded in 2023 by Abdul Kaiyum Sani, a CSE graduate of PUST. Websites, AI agents, automation and custom SaaS that templates can't build.",
   path: PATH,
   type: "profile",
   absoluteTitle: true,
@@ -62,16 +62,9 @@ const heroStats = [
   { value: "2023", label: "building since", color: "text-amber-300" },
 ];
 
-const marquee = [
-  { label: "Websites", color: "from-sky-400 to-blue-400" },
-  { label: "SaaS Platforms", color: "from-violet-400 to-purple-500" },
-  { label: "n8n Automation", color: "from-emerald-300 to-emerald-500" },
-  { label: "SEO Content", color: "from-amber-300 to-amber-500" },
-];
-
 const introStats = [
   { value: "2023", label: "Founded", text: "text-blue-600", card: "from-blue-50 border-blue-100" },
-  { value: "4+", label: "Core capabilities", text: "text-violet-600", card: "from-violet-50 border-violet-100" },
+  { value: "B.Sc.", label: "Computer Science & Engineering", text: "text-violet-600", card: "from-violet-50 border-violet-100" },
   { value: "20+", label: "Businesses served", text: "text-emerald-600", card: "from-emerald-50 border-emerald-100" },
   { value: "US", label: "Target market", text: "text-amber-600", card: "from-amber-50 border-amber-100" },
 ];
@@ -219,14 +212,14 @@ export default function AboutPage() {
 
       {/* ================= HERO ================= */}
       <section className="relative overflow-hidden lg:min-h-[720px]">
-        <div className="relative aspect-[16/10] w-full lg:absolute lg:inset-y-0 lg:left-0 lg:aspect-auto lg:w-[54%] xl:w-[56%] 2xl:w-[60%]">
+        <div className="relative aspect-[16/10] w-full lg:absolute lg:inset-y-0 lg:left-0 lg:aspect-auto lg:w-[58%] xl:w-[60%] 2xl:w-[62%]">
           <Image
-            src="/images/about-hero-founder.jpg"
+            src="/images/about-hero-founder-clean.jpg"
             alt={`${AUTHOR_NAME}, founder of DeployHobe, reviewing a project on a tablet`}
             fill
             priority
             sizes="(min-width: 1024px) 56vw, 100vw"
-            className="object-cover object-[22%_center] lg:object-[26%_center] 2xl:object-[12%_center]"
+            className="object-cover object-[18%_center] lg:object-left"
           />
           <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-[#070B1A] via-[#070B1A]/10 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:from-60% lg:via-[#070B1A]/60 lg:to-[#070B1A]" />
           <div aria-hidden className="absolute inset-x-0 bottom-0 hidden h-40 bg-gradient-to-t from-[#070B1A] to-transparent lg:block" />
@@ -236,14 +229,15 @@ export default function AboutPage() {
           <div className="-mt-10 lg:ml-auto lg:mt-0 lg:w-[40%] lg:max-w-[600px]">
             <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 py-1 pl-1 pr-3 text-xs text-white/75 backdrop-blur">
               <span className="rounded-full bg-gradient-to-r from-blue-500 to-violet-500 px-2.5 py-0.5 font-semibold text-white">About DeployHobe</span>
-              Digital engineering &amp; automation
+              AI-native engineering studio
             </p>
             <h1 className="mt-5 font-display text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl lg:text-[52px] xl:text-[60px]">
-              We Build the Technology <span className={GRADIENT_TEXT}>Behind Better Businesses.</span>
+              <span className="block text-white/55">AI writes code.</span>
+              <span className={GRADIENT_TEXT}>We engineer what it can&apos;t.</span>
             </h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg">
-              DeployHobe (formerly SaniForge) is a digital engineering and automation company. High-performance websites, custom SaaS platforms, SEO and intelligent
-              automation, built as one connected system so your business works smarter and grows further.
+              DeployHobe (formerly SaniForge) is an AI-native engineering studio founded by a computer science graduate. We build conversion websites, AI agents,
+              automations and custom SaaS that templates and chatbots can&apos;t, using AI where it&apos;s faster and hand-built engineering where it matters.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
@@ -294,23 +288,11 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* ================= MARQUEE ================= */}
-      <div aria-hidden className="overflow-hidden border-y border-white/5 bg-[#0A1024] py-5">
-        <div className="trusted-marquee flex w-max">
-          {[0, 1].map((dup) => (
-            <div key={dup} className="flex shrink-0 items-center">
-              {[...marquee, ...marquee].map((m, i) => (
-                <span key={`${dup}-${i}`} className="flex items-center">
-                  <span className={`bg-gradient-to-r ${m.color} bg-clip-text px-8 font-display text-2xl font-extrabold text-transparent sm:text-3xl`}>
-                    {m.label}
-                  </span>
-                  <span className="text-xl text-white/25">✦</span>
-                </span>
-              ))}
-            </div>
-          ))}
-        </div>
-      </div>
+      {/* ================= MEET THE FOUNDER (right under the hero) ================= */}
+      <FounderSpotlight />
+
+      {/* ================= WHAT WE BUILD: icon carousel ================= */}
+      <IconMarquee />
 
       {/* ================= BUILD. AUTOMATE. GROW. ================= */}
       <section className="bg-white py-20 text-[#0B1A3D] sm:py-24">
@@ -486,91 +468,13 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* ================= MEET THE FOUNDER ================= */}
-      <section className="relative overflow-hidden py-20 sm:py-28">
-        <div aria-hidden className="pointer-events-none absolute -right-40 top-1/3 h-96 w-96 rounded-full bg-amber-500/10 blur-3xl" />
-        <div className="container-px relative mx-auto grid max-w-[1200px] items-center gap-12 lg:grid-cols-[1.1fr_1fr]">
-          <Reveal>
-            <div className="relative rounded-3xl bg-gradient-to-br from-amber-400 via-violet-500 to-blue-500 p-[1.5px]">
-              <div className="relative aspect-video overflow-hidden rounded-[22px] bg-black">
-                <video
-                  src="/video/intro-main.mp4"
-                  className="h-full w-full object-cover"
-                  autoPlay
-                  muted
-                  loop
-                  playsInline
-                  controls
-                  preload="metadata"
-                  controlsList="nodownload"
-                  aria-label={`Intro video: ${AUTHOR_NAME}, founder of DeployHobe`}
-                >
-                  Your browser does not support the video tag.
-                </video>
-              </div>
-            </div>
-            <a
-              href={site.growminionUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="relative z-10 mt-4 flex w-fit items-center gap-3 rounded-xl border border-white/10 bg-[#0B1022]/95 px-4 py-2.5 shadow-xl backdrop-blur transition-colors hover:border-[#F5D90A]/50"
-            >
-              <Image src="/images/growminion-logo.png" alt="GrowMinion" width={884} height={273} className="h-6 w-auto" />
-              <span className="text-xs leading-tight">
-                <span className="block font-bold text-white">GrowMinion core team member</span>
-                <span className="text-white/65">Web &amp; Automation Engineer</span>
-              </span>
-            </a>
-          </Reveal>
-
-          <Reveal delay={0.1}>
-            <p className="text-sm font-semibold text-amber-300">Meet the founder</p>
-            <h2 className="mt-3 font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
-              Built With Vision. <span className={GRADIENT_TEXT}>Driven by Engineering.</span>
-            </h2>
-            <p className="mt-6 font-display text-xl font-bold">{AUTHOR_NAME}</p>
-            <p className="text-sm text-white/55">Founder &amp; Lead Engineer, DeployHobe</p>
-            <p className="mt-5 leading-relaxed text-white/75">
-              {linkifyGrowMinion(
-                "DeployHobe was founded by Abdul Kaiyum Sani to make modern technology more accessible and useful for growing businesses. Combining full-stack development, SEO strategy, SaaS engineering and workflow automation, he focuses on solutions that create measurable business value. He is also a core team member at GrowMinion."
-              )}
-            </p>
-            <ul className="mt-7 grid grid-cols-3 gap-3">
-              <li className="rounded-xl border border-sky-400/25 bg-sky-400/5 p-4">
-                <p className="font-display text-xl font-extrabold text-sky-300">Core member</p>
-                <p className="text-xs text-white/60">
-                  at <GrowMinionLink />
-                </p>
-              </li>
-              <li className="rounded-xl border border-violet-400/25 bg-violet-400/5 p-4">
-                <p className="font-display text-xl font-extrabold text-violet-300">3 SaaS</p>
-                <p className="text-xs text-white/60">products helped build</p>
-              </li>
-              <li className="rounded-xl border border-amber-400/25 bg-amber-400/5 p-4">
-                <p className="font-display text-xl font-extrabold text-amber-300">CSE</p>
-                <p className="text-xs text-white/60">engineering foundation</p>
-              </li>
-            </ul>
-            <div className="mt-7 flex flex-wrap gap-5 text-sm font-semibold text-sky-300">
-              <a href={SOCIAL_LINKS.linkedin} rel="me noopener" target="_blank" className="inline-flex items-center gap-1.5 underline underline-offset-4 hover:text-sky-200">
-                <Linkedin size={15} /> LinkedIn
-              </a>
-              <a href={SOCIAL_LINKS.github} rel="me noopener" target="_blank" className="inline-flex items-center gap-1.5 underline underline-offset-4 hover:text-sky-200">
-                <Github size={15} /> GitHub
-              </a>
-              <a href={SOCIAL_LINKS.facebook} rel="me noopener" target="_blank" className="inline-flex items-center gap-1.5 underline underline-offset-4 hover:text-sky-200">
-                <Facebook size={15} /> Facebook
-              </a>
-            </div>
-          </Reveal>
-        </div>
-      </section>
+      <EdgeBand variant="about" />
 
       {/* ================= JOURNEY + CTA ================= */}
       <section className="bg-white py-20 text-[#0B1A3D] sm:py-28">
         <div className="container-px mx-auto max-w-[1200px]">
           <p className="text-sm font-semibold text-blue-600">Our journey</p>
-          <h2 className="mt-3 max-w-xl font-display text-4xl font-extrabold tracking-tight sm:text-5xl">From One Desk to a Digital Forge</h2>
+          <h2 className="mt-3 max-w-xl font-display text-4xl font-extrabold tracking-tight sm:text-5xl">From One Desk to an Engineering Studio</h2>
 
           <div aria-hidden className="relative mt-10 hidden h-12 items-center md:flex">
             <span className="absolute inset-x-0 top-1/2 h-0.5 -translate-y-1/2 bg-gradient-to-r from-blue-600 via-violet-600 to-amber-500" />

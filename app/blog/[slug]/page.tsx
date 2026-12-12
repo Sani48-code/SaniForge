@@ -24,6 +24,7 @@ import { blogMdxComponents } from "@/components/mdx";
 import { getAllPosts, getPostBySlug, getRelatedPosts, getAdjacentPosts } from "@/lib/mdx";
 import { site } from "@/lib/data/site";
 import { buildMetadata } from "@/lib/seo";
+import EdgeBand from "@/components/edge/EdgeBand";
 
 // Posts scheduled for the future or added after the build are rendered on demand and cached.
 export const revalidate = 300;
@@ -427,6 +428,7 @@ export default async function BlogPostPage({
 
       {/* Related Posts */}
       <RelatedPosts posts={related} />
+      <EdgeBand variant="blog" compact />
     </div>
   );
 }

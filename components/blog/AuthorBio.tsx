@@ -19,12 +19,12 @@ export default function AuthorBio() {
         <div className="flex flex-wrap items-center gap-2">
           <h4 className="font-display text-xl font-bold text-slate-900">{site.founder}</h4>
           <span className="rounded-full bg-blue-100 px-2.5 py-0.5 font-mono text-[11px] font-semibold text-blue-700">
-            n8n Developer &amp; Growth Engineer
+            Founder &amp; Software Engineer
           </span>
         </div>
         <p className="mt-2 text-sm leading-relaxed text-slate-600">
           {linkifyGrowMinion(
-            "Founder of DeployHobe and a full-stack developer and core team member at GrowMinion. DeployHobe builds fast websites, SEO content that ranks and n8n automations for US law firms and local businesses."
+            "Founder of DeployHobe, B.Sc. in Computer Science & Engineering (PUST) and a core team member at GrowMinion. He uses AI where it is faster and engineers the rest by hand: websites, AI agents, n8n automations and SaaS."
           )}
         </p>
       </div>

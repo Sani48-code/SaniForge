@@ -4,6 +4,7 @@ import { CheckCircle2, Clock, MessagesSquare, Target } from "lucide-react";
 import BookingFlow from "@/components/booking/BookingFlow";
 import JsonLd from "@/components/seo/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
+import EdgeBand from "@/components/edge/EdgeBand";
 import { site } from "@/lib/data/site";
 
 export const metadata: Metadata = buildMetadata({
@@ -70,6 +71,7 @@ export default function BookACallPage() {
           </div>
         </div>
       </section>
+      <EdgeBand variant="contact" />
     </div>
   );
 }

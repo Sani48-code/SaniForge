@@ -221,14 +221,14 @@ export default function Hero() {
           <div className="relative z-10 flex flex-col pt-2 pb-16 lg:pb-24 lg:pr-4 xl:-ml-6">
             {/* Main Headline */}
             <h1 className="font-display text-[32px] sm:text-5xl lg:text-[50px] xl:text-[54px] font-extrabold tracking-tight text-slate-900 leading-[1.12] text-balance">
-              It&apos;s Not Just About Working Harder. It&apos;s About <span className="text-[#F59E0B]">Building Smarter.</span>
+              <span className="block text-slate-400">AI writes code.</span>
+              <span className="block">We engineer what it can&apos;t.</span>
             </h1>
 
             {/* Subtitle */}
             <p className="mt-5 max-w-xl text-base sm:text-lg leading-relaxed text-slate-600 font-normal">
-              We turn ambitious ideas into powerful digital solutions. From high-performing websites and custom SaaS platforms to SEO strategies and
-              intelligent automations powered by n8n and GoHighLevel, we build the technology that helps businesses attract customers, streamline
-              operations, and scale smarter.
+              DeployHobe is an AI-native engineering studio. We build conversion websites, AI agents, n8n automations and custom SaaS that templates
+              and chatbots can&apos;t. AI when it&apos;s faster, hand-built engineering when it matters, and a CSE-trained engineer accountable for every line.
             </p>
 
             {/* Dual CTAs */}

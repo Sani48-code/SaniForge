@@ -212,3 +212,18 @@ html {
 }
 
 @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+/* Icon carousel on About (leftward row) */
+@keyframes edge-left {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.edge-marquee-left {
+  animation: edge-left 45s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .edge-marquee-left,
+  .trusted-marquee {
+    animation-play-state: paused;
+  }
+}

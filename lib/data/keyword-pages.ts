@@ -171,7 +171,7 @@ export const keywordPages: Record<KeywordSlug, KeywordPage> = {
       h1: "Full-Stack Developer for Fast Websites, Web Apps and SaaS",
       intro: [
         "DeployHobe is a full-stack development company working with the MERN stack, TypeScript and Next.js. We build the whole product ourselves: the interface your visitors use, the API behind it and the database that stores it, so nothing falls into the gap between a front-end and a back-end contractor.",
-        "Our founder, Abdul Kaiyum Sani, is a CSE student, so the fundamentals are solid: data structures, databases, networking and system design. As a GrowMinion core team member he has helped build three SaaS products in code, and for clients we build business websites that load fast, rank and turn visitors into enquiries.",
+        "Our founder, Abdul Kaiyum Sani, holds a B.Sc. in Computer Science & Engineering from Pabna University of Science and Technology, so the fundamentals are solid: data structures, databases, networking and system design. As a GrowMinion core team member he has helped build three SaaS products in code, and for clients we build business websites that load fast, rank and turn visitors into enquiries.",
       ],
       proof: [
         { value: "3x", label: "lead form submissions in 90 days after a rebuild" },

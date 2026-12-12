@@ -8,6 +8,7 @@ import { industries } from "@/lib/data/who-we-help";
 import { site } from "@/lib/data/site";
 import AnimatedIcon from "@/components/ui/AnimatedIcon";
 import Reveal from "@/components/projects/Reveal";
+import EdgeBand from "@/components/edge/EdgeBand";
 import { industryIcons } from "@/components/who-we-help/icons";
 
 const PATH = "/who-we-help";
@@ -111,6 +112,7 @@ export default function WhoWeHelpPage() {
           </div>
         </div>
       </section>
+      <EdgeBand variant="industries" />
     </div>
   );
 }

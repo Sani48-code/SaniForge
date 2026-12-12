@@ -8,6 +8,7 @@ import { breadcrumbSchema, softwareProductSchema } from "@/lib/schema";
 import { builtProducts, BUILT_FOR, GROWMINION_URL } from "@/lib/data/built-products";
 import { site } from "@/lib/data/site";
 import { AUTHOR_NAME } from "@/lib/site";
+import EdgeBand from "@/components/edge/EdgeBand";
 import Reveal from "@/components/projects/Reveal";
 
 export const metadata: Metadata = buildMetadata({
@@ -122,6 +123,7 @@ export default function ProductsPage() {
           </Link>
         </div>
       </section>
+      <EdgeBand variant="products" />
     </div>
   );
 }

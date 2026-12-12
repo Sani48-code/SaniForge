@@ -31,9 +31,35 @@ export function personSchema(): Json {
     "@id": PERSON_ID,
     name: AUTHOR_NAME,
     alternateName: ["Sani", "Abdul Kaiyum"],
-    jobTitle: "Founder",
+    jobTitle: "Founder & Lead Engineer",
     description:
-      "n8n developer, full-stack developer and growth engineer building fast websites, SEO content and lead automation for US law firms and local businesses.",
+      "Software engineer with a B.Sc. in Computer Science & Engineering from Pabna University of Science and Technology. Founder of DeployHobe, an AI-native engineering studio building websites, AI agents, n8n automation and SaaS.",
+    alumniOf: {
+      "@type": "CollegeOrUniversity",
+      name: "Pabna University of Science and Technology",
+      alternateName: "PUST",
+      url: "https://www.pust.ac.bd/",
+    },
+    hasCredential: [
+      {
+        "@type": "EducationalOccupationalCredential",
+        credentialCategory: "degree",
+        name: "B.Sc. in Computer Science & Engineering",
+        recognizedBy: { "@type": "CollegeOrUniversity", name: "Pabna University of Science and Technology" },
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        credentialCategory: "certificate",
+        name: "Complete Web Development",
+        recognizedBy: { "@type": "Organization", name: "Programming Hero" },
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        credentialCategory: "certificate",
+        name: "Introduction to Google Cloud Platform",
+        recognizedBy: { "@type": "Organization", name: "Simplilearn" },
+      },
+    ],
     url: SITE_URL,
     image: absoluteUrl("/images/portrait-suit-1.png"),
     email: "contact.sani@proton.me",
@@ -43,6 +69,8 @@ export function personSchema(): Json {
       { "@type": "Organization", name: "GrowMinion", url: "https://growminion.com/" },
     ],
     knowsAbout: [
+      "Software engineering",
+      "AI agents",
       "n8n",
       "Workflow automation",
       "Full-stack development",

@@ -11,6 +11,7 @@ import WorkSection from "@/components/home/WorkSection";
 import BuiltProductsSection from "@/components/home/BuiltProductsSection";
 import BlogPreview from "@/components/home/BlogPreview";
 import ContactSection from "@/components/home/ContactSection";
+import EdgeBand from "@/components/edge/EdgeBand";
 
 export const metadata: Metadata = buildMetadata({
   title: site.title,
@@ -30,6 +31,7 @@ export default function HomePage() {
       <Hero />
       <AboutSection />
       <ExperienceSection />
+      <EdgeBand variant="home" />
       <WhyChooseUsSection />
       <WorkSection />
       <BuiltProductsSection />

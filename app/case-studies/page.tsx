@@ -25,6 +25,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 import AnimatedIcon, { type IconTone } from "@/components/ui/AnimatedIcon";
 import CaseStudyGrid, { type CaseStudyCardData } from "@/components/case-studies/CaseStudyGrid";
 import { industryIcons } from "@/components/who-we-help/icons";
+import EdgeBand from "@/components/edge/EdgeBand";
 
 export const metadata: Metadata = buildMetadata({
   title: "Case Studies: Websites, SEO Content & Automation Results",
@@ -251,6 +252,7 @@ export default function CaseStudiesPage() {
           </div>
         </section>
       </main>
+      <EdgeBand variant="work" />
     </div>
   );
 }

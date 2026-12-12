@@ -13,7 +13,7 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || DEFAULT_SITE_URL).r
 
 export const SITE_NAME = "DeployHobe";
 export const AUTHOR_NAME = "Abdul Kaiyum Sani";
-export const AUTHOR_ROLE = "n8n Developer, Full-Stack Developer & Growth Engineer";
+export const AUTHOR_ROLE = "Software Engineer, Founder of DeployHobe";
 
 /** DeployHobe company pages: shown on the site and used for the business/organization schema. */
 export const SOCIAL_LINKS = {
@@ -33,7 +33,7 @@ export const PERSONAL_LINKS = {
  * Last meaningful edit to the static pages (home, services, projects, booking).
  * Bump this when their content changes so the sitemap's lastModified stays honest.
  */
-export const STATIC_CONTENT_UPDATED = "2026-12-08";
+export const STATIC_CONTENT_UPDATED = "2026-12-13";
 
 /** Timezone used when a content date has no time of its own (Asia/Dhaka, no DST). */
 export const SITE_TZ_OFFSET = "+06:00";

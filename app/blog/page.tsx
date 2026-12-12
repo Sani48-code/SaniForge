@@ -10,6 +10,7 @@ import ProblemsLessons from "@/components/journal/ProblemsLessons";
 import BehindTheBuild from "@/components/journal/BehindTheBuild";
 import { ApproachSection, JournalCta } from "@/components/journal/JournalClosing";
 import { getAllPosts, getFeaturedPost, toSummary } from "@/lib/mdx";
+import EdgeBand from "@/components/edge/EdgeBand";
 import { site } from "@/lib/data/site";
 
 // Re-evaluate periodically so scheduled posts go live once their date passes.
@@ -59,6 +60,7 @@ export default function BlogPage() {
       )}
       <ProblemsLessons posts={summaries} />
       <BehindTheBuild posts={summaries} />
+      <EdgeBand variant="blog" />
       <ApproachSection />
       <JournalCta />
     </div>

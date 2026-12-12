@@ -10,6 +10,7 @@ import { PipelineExample, SearchConsoleExample } from "./ExampleVisuals";
 import { sharedConsult, type LandingImage, type ServiceLanding } from "@/lib/data/service-landings";
 import { site } from "@/lib/data/site";
 import { linkifyGrowMinion } from "@/lib/linkify-growminion";
+import EdgeBand from "@/components/edge/EdgeBand";
 import type { ServiceSlug } from "@/lib/data/services";
 
 type Offer = { title: string; text: string; points?: string[] };
@@ -423,6 +424,7 @@ export default function ServiceLandingPage({
           </Reveal>
         </div>
       </section>
+      <EdgeBand variant="services" compact />
     </div>
   );
 }

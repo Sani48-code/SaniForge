@@ -15,6 +15,7 @@ import {
 } from "@/components/services-page/JourneyAndClosing";
 import { services } from "@/lib/data/services";
 import { site } from "@/lib/data/site";
+import EdgeBand from "@/components/edge/EdgeBand";
 
 export const metadata: Metadata = buildMetadata({
   title: "Full Stack Dev & n8n Automation Services",
@@ -56,6 +57,7 @@ export default function ServicesPage() {
       <ServicesHero />
       <ServicePanels />
       <WhyWorkWithMe />
+      <EdgeBand variant="services" />
       <ProcessFive />
       <TechCapabilities />
       <JourneySection />

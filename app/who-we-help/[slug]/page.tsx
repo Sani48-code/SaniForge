@@ -12,6 +12,7 @@ import { site } from "@/lib/data/site";
 import AnimatedIcon from "@/components/ui/AnimatedIcon";
 import Reveal from "@/components/projects/Reveal";
 import { industryIcons } from "@/components/who-we-help/icons";
+import EdgeBand from "@/components/edge/EdgeBand";
 
 type Params = { slug: string };
 
@@ -258,6 +259,7 @@ export default async function IndustryPage({ params }: { params: Params | Promis
           </div>
         </div>
       </section>
+      <EdgeBand variant="industries" compact />
     </div>
   );
 }

@@ -6,7 +6,7 @@ import { GrowMinionLink, linkifyGrowMinion } from "@/lib/linkify-growminion";
 
 const highlights = [
   { icon: Code2, title: "Full-Stack Dev", sub: "MERN Stack", tone: "from-blue-accent to-blue-soft", href: "/full-stack-developer" },
-  { icon: GraduationCap, title: "CSE Student", sub: "Strong Fundamentals", tone: "from-gold to-gold-soft" },
+  { icon: GraduationCap, title: "B.Sc. in CSE", sub: "Pabna University of Science & Technology", tone: "from-gold to-gold-soft", href: "/about#founder" },
   { icon: Briefcase, title: "Real-World Work", sub: "Shipped for US Clients", tone: "from-blue-accent to-gold" },
   { icon: Workflow, title: "n8n Developer", sub: "Custom Workflows", tone: "from-gold to-gold-light", href: "/n8n-developer" },
   { icon: Search, title: "Growth Engineer", sub: "SEO & Lead Gen", tone: "from-blue-soft to-blue-accent", href: "/growth-engineer" },
@@ -41,11 +41,11 @@ export default function AboutSection() {
           <FadeIn delay={0.1}>
             <p className="mt-6 max-w-xl text-base font-medium leading-relaxed text-[#1B2338] sm:text-lg [&_a]:!text-[#0B1A3D] [&_a]:!decoration-[#0B1A3D]/60">
               {linkifyGrowMinion(
-                "DeployHobe was founded by Abdul Kaiyum Sani, a full-stack developer, n8n developer and growth engineer, and a core team member at GrowMinion. He's also a CSE student, so the fundamentals are solid: data structures, databases, networking and system design."
+                "DeployHobe was founded by Abdul Kaiyum Sani, a full-stack developer, n8n developer and growth engineer, and a core team member at GrowMinion. He holds a B.Sc. in Computer Science & Engineering from Pabna University of Science and Technology, so the fundamentals are solid: data structures, databases, networking and system design."
               )}
             </p>
             <p className="mt-4 max-w-xl text-base font-medium leading-relaxed text-[#1B2338] sm:text-lg [&_a]:!text-[#0B1A3D] [&_a]:!decoration-[#0B1A3D]/60">
-              Today, DeployHobe ships client websites, n8n automations and AI-powered SaaS products for businesses across the US. As growth engineers, we tie every build to a number you care about: rankings, leads or booked calls.
+              AI can write a website in an afternoon. It can&apos;t tell you why it won&apos;t rank, why the leads go cold or why the app falls over at 500 users. That&apos;s the work we take on: client websites, n8n automations and AI-powered SaaS, each tied to a number you care about.
             </p>
           </FadeIn>
 

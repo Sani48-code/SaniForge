@@ -32,6 +32,7 @@ import { site } from "@/lib/data/site";
 import { buildMetadata } from "@/lib/seo";
 import JsonLd from "@/components/seo/JsonLd";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
+import EdgeBand from "@/components/edge/EdgeBand";
 
 const ResultsChart = dynamic(() => import("@/components/work/ResultsChart"), {
   loading: () => <div className="h-64 w-full animate-pulse rounded-2xl bg-slate-100" aria-hidden="true" />,
@@ -709,6 +710,7 @@ export default async function CaseStudyPage({
           </section>
         )}
       </main>
+      <EdgeBand variant="work" compact />
     </div>
   );
 }

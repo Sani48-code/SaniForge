@@ -12,6 +12,7 @@ import IndustriesGrid from "@/components/projects/IndustriesGrid";
 import WhyWorkWithMe from "@/components/projects/WhyWorkWithMe";
 import ProjectsCta from "@/components/projects/ProjectsCta";
 import { conceptProjects, featuredProjects, writingSamples } from "@/lib/data/projects-page";
+import EdgeBand from "@/components/edge/EdgeBand";
 import { site } from "@/lib/data/site";
 
 export const metadata: Metadata = buildMetadata({
@@ -42,6 +43,7 @@ export default function ProjectsPage() {
       <FeaturedSaas />
       <ConceptProjects />
       <WritingSamples />
+      <EdgeBand variant="work" />
       <ProcessTimeline />
       <IndustriesGrid />
       <WhyWorkWithMe />

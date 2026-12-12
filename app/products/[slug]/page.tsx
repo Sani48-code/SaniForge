@@ -8,6 +8,7 @@ import JsonLd from "@/components/seo/JsonLd";
 import { breadcrumbSchema, faqSchema, softwareProductSchema } from "@/lib/schema";
 import { builtProducts, getBuiltProduct, productFaqs, BUILT_FOR, GROWMINION_URL } from "@/lib/data/built-products";
 import { site } from "@/lib/data/site";
+import EdgeBand from "@/components/edge/EdgeBand";
 import { AUTHOR_NAME } from "@/lib/site";
 
 type Params = { slug: string };
@@ -132,6 +133,7 @@ export default async function ProductPage({ params }: { params: Params | Promise
           </div>
         </div>
       </section>
+      <EdgeBand variant="products" compact />
     </div>
   );
 }
