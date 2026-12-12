@@ -216,7 +216,7 @@ export default function Hero() {
       />
 
       <div className="container-px mx-auto max-w-[1400px] lg:px-10 xl:px-16">
-        <div className="grid grid-cols-1 items-end gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:gap-16 xl:gap-24">
+        <div className="grid grid-cols-1 items-end gap-12 lg:items-start lg:grid-cols-[0.95fr_1.05fr] lg:gap-16 xl:gap-24">
           {/* ================= LEFT COLUMN ================= */}
           <div className="relative z-10 flex flex-col pt-2 pb-16 lg:pb-24 lg:pr-4 xl:-ml-6">
             {/* Main Headline */}
@@ -296,7 +296,7 @@ export default function Hero() {
           </div>
 
           {/* ================= RIGHT COLUMN (PORTRAIT + BENTO CARDS) ================= */}
-          <div className="relative mx-auto flex w-full overflow-visible items-end justify-center lg:justify-end lg:pr-4 xl:pr-0 min-h-[520px] sm:min-h-[640px] lg:min-h-[640px]">
+          <div className="relative mx-auto flex w-full overflow-visible items-end justify-center lg:justify-end lg:pr-4 xl:pr-0 min-h-[520px] sm:min-h-[640px] lg:h-[calc(100svh-96px)] lg:min-h-[520px] lg:max-h-[820px]">
             {/* 1. Backdrop Architectural Circle Halo (Layer z-10) */}
             <div
               className="pointer-events-none absolute left-1/2 lg:left-auto lg:right-0 bottom-[10%] -translate-x-1/2 lg:translate-x-0 z-10 h-[380px] w-[380px] sm:h-[480px] sm:w-[480px] lg:h-[540px] lg:w-[540px] rounded-full bg-gradient-to-tr from-blue-200/70 via-blue-100/80 to-indigo-100/60 shadow-[0_0_90px_rgba(59,130,246,0.18)]"
@@ -348,7 +348,7 @@ export default function Hero() {
                 height={884}
                 priority
                 sizes="(max-width: 640px) 440px, (max-width: 1024px) 500px, 620px"
-                className="relative z-20 h-[560px] sm:h-[640px] lg:h-[calc(100svh-120px)] lg:max-h-[800px] w-auto object-contain select-none pointer-events-none"
+                className="relative z-20 h-[560px] sm:h-[640px] lg:h-[calc(100svh-104px)] lg:min-h-[500px] lg:max-h-[800px] w-auto object-contain select-none pointer-events-none lg:[mask-image:linear-gradient(to_bottom,black_88%,transparent)]"
               />
             </div>
           </div>
