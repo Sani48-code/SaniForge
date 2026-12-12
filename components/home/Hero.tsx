@@ -11,6 +11,11 @@ import {
   Filter,
   Workflow,
   Github,
+  Infinity,
+  Container,
+  Leaf,
+  Zap,
+  Bot,
 } from "lucide-react";
 import { site } from "@/lib/data/site";
 
@@ -135,6 +140,27 @@ const techBadges: TechBadge[] = [
     pos: "hidden lg:flex right-0 top-[56%]",
     icon: <Github className="h-7 w-7 text-slate-900" strokeWidth={2} />,
   },
+];
+
+const expertise: { name: string; icon: ReactNode }[] = [
+  { name: "TypeScript", icon: <span className={`${letterBox} items-end justify-end bg-[#3178C6] p-0.5 text-[12px] text-white`}>TS</span> },
+  { name: "JavaScript", icon: <span className={`${letterBox} items-end justify-end bg-[#F7DF1E] p-0.5 text-[12px] text-slate-900`}>JS</span> },
+  { name: "PHP", icon: <span className={`${badgeText} flex h-8 w-9 items-center justify-center rounded-full bg-[#777BB4] text-[11px] italic text-white`}>php</span> },
+  { name: "React", icon: techBadges[1].icon },
+  { name: "Next.js", icon: <span className={`${badgeText} flex h-8 w-8 items-center justify-center rounded-full bg-slate-900 text-[15px] text-white`}>N</span> },
+  { name: "Node.js", icon: techBadges[6].icon },
+  { name: "Python", icon: <span className={`${letterBox} bg-gradient-to-br from-[#3776AB] to-[#FFD43B] text-white`}>Py</span> },
+  { name: "DevOps & CI/CD", icon: <Infinity className="h-7 w-7 text-indigo-500" strokeWidth={2.4} /> },
+  { name: "Docker", icon: <Container className="h-7 w-7 text-[#2496ED]" strokeWidth={2.2} /> },
+  { name: "Vercel", icon: <span className="h-0 w-0 border-x-[11px] border-b-[19px] border-x-transparent border-b-black" /> },
+  { name: "MongoDB", icon: <Leaf className="h-7 w-7 text-[#47A248]" strokeWidth={2.4} /> },
+  { name: "Supabase", icon: <Zap className="h-7 w-7 text-[#3ECF8E]" strokeWidth={2.4} /> },
+  { name: "n8n", icon: techBadges[0].icon },
+  { name: "AI agents", icon: <Bot className="h-7 w-7 text-violet-500" strokeWidth={2.2} /> },
+  { name: "Tailwind CSS", icon: techBadges[7].icon },
+  { name: "GoHighLevel", icon: techBadges[8].icon },
+  { name: "Technical SEO", icon: techBadges[9].icon },
+  { name: "GitHub", icon: <Github className="h-7 w-7 text-slate-900" strokeWidth={2} /> },
 ];
 
 const proofStrip: { value: string; label: string; href?: string }[] = [
@@ -274,25 +300,6 @@ export default function Hero() {
               })}
             </ul>
 
-            {/* Trusted By / Tech Logo Strip */}
-            <div className="mt-10 max-w-xl">
-              <p className="font-mono text-sm font-bold uppercase tracking-[0.2em] text-slate-600 sm:text-base">
-                TRUSTED BY BUSINESSES
-              </p>
-              <div className="marquee-mask relative mt-4 overflow-hidden">
-                <div
-                  className="flex w-max items-center text-slate-400 trusted-marquee hover:[animation-play-state:paused]"
-                  style={{ animationDuration: "35s" }}
-                >
-                  <div className="flex shrink-0 items-center gap-8 pr-8 sm:gap-10 sm:pr-10">
-                    <TrustedLogos />
-                  </div>
-                  <div className="flex shrink-0 items-center gap-8 pr-8 sm:gap-10 sm:pr-10" aria-hidden="true">
-                    <TrustedLogos />
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
 
           {/* ================= RIGHT COLUMN (PORTRAIT + BENTO CARDS) ================= */}
@@ -351,6 +358,38 @@ export default function Hero() {
                 className="relative z-20 h-[560px] sm:h-[640px] lg:h-[calc(100svh-104px)] lg:min-h-[500px] lg:max-h-[800px] w-auto object-contain select-none pointer-events-none lg:[mask-image:linear-gradient(to_bottom,black_88%,transparent)]"
               />
             </div>
+          </div>
+                </div>
+
+        {/* ================= TRUSTED BY + EXPERTISE (full width) ================= */}
+        <div className="relative z-30 -mt-6 pb-12 pt-8 lg:-mt-10">
+          <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
+            <p className="font-display text-lg font-bold text-slate-900 sm:text-xl">Trusted by businesses. Fluent in the whole stack.</p>
+            <p className="text-sm text-slate-500">Clients we&apos;ve shipped for, and the tools we ship with</p>
+          </div>
+          <div className="marquee-mask relative mt-6 overflow-hidden">
+            <div className="flex w-max items-center trusted-marquee hover:[animation-play-state:paused]" style={{ animationDuration: "40s" }}>
+              <div className="flex shrink-0 items-center gap-10 pr-10 sm:gap-14 sm:pr-14">
+                <TrustedLogos />
+              </div>
+              <div className="flex shrink-0 items-center gap-10 pr-10 sm:gap-14 sm:pr-14" aria-hidden="true">
+                <TrustedLogos />
+              </div>
+            </div>
+          </div>
+          <div className="marquee-mask relative mt-5 overflow-hidden">
+            <ul className="flex w-max items-center edge-marquee-left hover:[animation-play-state:paused]" aria-label="Our expertise">
+              {[0, 1].map((dup) => (
+                <li key={dup} aria-hidden={dup === 1} className="flex shrink-0 items-center gap-3 pr-3">
+                  {expertise.map((e) => (
+                    <span key={e.name} className="flex items-center gap-2.5 rounded-xl border border-slate-200 bg-white py-2 pl-2 pr-4 shadow-sm">
+                      <span className="flex h-8 w-8 items-center justify-center">{e.icon}</span>
+                      <span className="whitespace-nowrap text-sm font-semibold text-slate-700">{e.name}</span>
+                    </span>
+                  ))}
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </div>

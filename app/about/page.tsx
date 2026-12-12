@@ -212,37 +212,30 @@ export default function AboutPage() {
 
       {/* ================= HERO ================= */}
       <section className="relative isolate overflow-hidden">
-        <div aria-hidden className="pointer-events-none absolute -right-32 top-10 -z-10 h-[520px] w-[520px] rounded-full bg-orange-500/15 blur-3xl" />
-        <div aria-hidden className="pointer-events-none absolute -left-40 bottom-0 -z-10 h-96 w-96 rounded-full bg-blue-600/15 blur-3xl" />
+        {/* Full-bleed photo on the left; it fades into the page on its right edge, no frame. */}
+        <div className="relative aspect-[16/9] w-full lg:absolute lg:left-0 lg:top-0 lg:w-[60%] xl:w-[62%]">
+          <Image
+            src="/images/about-hero-deployhobe.jpg"
+            alt={`${AUTHOR_NAME}, founder of DeployHobe, at his desk with the DeployHobe logo behind him`}
+            fill
+            priority
+            sizes="(min-width: 1024px) 62vw, 100vw"
+            className="object-cover"
+          />
+          <div aria-hidden className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-[#070B1A] to-transparent lg:hidden" />
+          <div aria-hidden className="absolute inset-y-0 right-0 hidden w-1/5 bg-gradient-to-r from-transparent to-[#070B1A] lg:block" />
+          <div aria-hidden className="absolute inset-x-0 bottom-0 hidden h-28 bg-gradient-to-t from-[#070B1A] to-transparent lg:block" />
+        </div>
 
-        <div className="container-px relative mx-auto max-w-[1360px] pb-10 pt-8 lg:pb-12 lg:pt-14">
-          <div className="grid items-center gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12">
-          <div className="relative order-1 lg:order-2">
-            <div className="relative overflow-hidden rounded-[28px] border border-white/10 shadow-[0_50px_100px_-40px_rgba(249,115,22,0.45)]">
-              <Image
-                src="/images/about-hero-deployhobe.jpg"
-                alt={`${AUTHOR_NAME}, founder of DeployHobe, at his desk with the DeployHobe logo behind him`}
-                width={1672}
-                height={941}
-                priority
-                sizes="(min-width: 1024px) 720px, 100vw"
-                className="h-auto w-full"
-              />
-            </div>
-          </div>
-
-          <div className="order-2 lg:order-1">
-            <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 py-1 pl-1 pr-3 text-xs text-white/75 backdrop-blur">
-              <span className="rounded-full bg-gradient-to-r from-blue-500 to-violet-500 px-2.5 py-0.5 font-semibold text-white">About DeployHobe</span>
-              AI-native engineering studio
-            </p>
-            <h1 className="mt-5 font-display text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl lg:text-[48px] xl:text-[56px]">
-              <span className="block text-white/55">AI writes code.</span>
-              <span className={GRADIENT_TEXT}>We engineer what it can&apos;t.</span>
+        <div className="container-px relative mx-auto max-w-[1360px] pb-10 lg:flex lg:min-h-[calc(60vw*0.5625)] lg:items-center lg:justify-end lg:py-12 xl:min-h-[calc(62vw*0.5625)]">
+          <div className="-mt-6 lg:mt-0 lg:w-[36%] lg:pl-6 xl:w-[34%]">
+            <h1 className="font-display text-4xl font-extrabold leading-[1.04] tracking-tight sm:text-5xl lg:text-[46px] xl:text-[54px]">
+              <span className="block text-white/55">Most agencies sell websites.</span>
+              <span className={GRADIENT_TEXT}>We ship systems that sell.</span>
             </h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg">
-              DeployHobe (formerly SaniForge) is an AI-native engineering studio founded by a computer science graduate. We build conversion websites, AI agents,
-              automations and custom SaaS that templates and chatbots can&apos;t, using AI where it&apos;s faster and hand-built engineering where it matters.
+              DeployHobe (formerly SaniForge) is the engineering studio founded by Abdul Kaiyum Sani, a computer science graduate who ships for a living. Sites, AI agents,
+              automations and SaaS, built so every part feeds the next: traffic into leads, leads into booked calls.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
@@ -268,9 +261,10 @@ export default function AboutPage() {
               ))}
             </ul>
           </div>
-          </div>
+        </div>
 
-          <div className="mt-12 grid gap-px overflow-hidden lg:mx-auto lg:max-w-[1360px] rounded-2xl border border-white/10 bg-white/10 backdrop-blur-md lg:mt-16 grid-cols-3 lg:grid-cols-4">
+        <div className="container-px relative mx-auto max-w-[1360px] pb-10 lg:mt-6 lg:pb-12">
+          <div className="grid grid-cols-3 gap-px overflow-hidden rounded-2xl border border-white/10 bg-white/10 backdrop-blur-md lg:grid-cols-4">
             <a
               href={site.growminionUrl}
               target="_blank"
