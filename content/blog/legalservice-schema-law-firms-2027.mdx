@@ -1,0 +1,265 @@
+---
+title: "LegalService Schema for Law Firms in 2027: What It Really Does in AI Search"
+slug: "legalservice-schema-law-firms-2027"
+excerpt: "Google removed FAQ rich results, said AI search needs no special markup, then showed slides on how schema feeds AI answers anyway. Here is what 2026 actually changed for law firm structured data, with copy-paste JSON-LD for offices, attorneys and practice areas."
+category: "SEO"
+date: "2026-12-31"
+image: "/images/blog/legalservice-schema-law-firms-2027.webp"
+imageAlt: "Diagram of a law firm's structured data: a LegalService office node connected to attorney Person nodes and practice-area Service nodes, feeding into Google's index and AI answers"
+seoTitle: "LegalService Schema for Law Firms (2027 Guide + JSON-LD)"
+seoDescription: "What LegalService schema does for law firms after 2026's AI search changes: Google's guidance, FAQ rich results removal, self-serving reviews, and copy-paste JSON-LD for offices, attorneys and practice areas."
+tags: ["schema", "structured data", "law firm SEO", "AI search", "LegalService", "local SEO"]
+keywords: ["legalservice schema", "legal service schema", "law firm schema markup", "attorney schema", "schema for law firms", "law firm structured data 2027", "LegalService JSON-LD"]
+problem: "Law firms are adding schema markup for AI search without knowing what Google actually reads, and copying outdated templates that use deprecated types and ineligible review stars."
+approach: "Mark up the firm as clean, consistent entities: one LegalService per office, a Person for each attorney, a Service for each practice area, all matching the visible page and the firm's directory listings."
+---
+
+On December 4, 2026, at Search Central Live in Zurich, a Google slide listed a popular belief as a myth: that AI Mode reads a page's raw JSON-LD at the moment it answers a question. The slide showed something less magical and more useful. Structured data is cleaned and filtered into indexed entities first, and AI Overviews and AI Mode then use those entities to support their answers.
+
+For law firms, that one slide settles a lot of confusion. Schema markup is not a secret switch for getting cited by AI. It is how you make sure Google's index holds a clean, correct picture of your firm: who you are, where your offices are, which attorneys work there and what you practice. In a year when AI answers took a large share of legal clicks, that picture matters more than it used to.
+
+This guide covers what changed in 2026, what LegalService schema actually does now, the markup a law firm needs, and the outdated advice to drop.
+
+## Key Takeaways
+
+- **Google says no special markup is needed for AI search.** Its guidance, updated December 2, 2026, says structured data isn't required for generative AI features, but is still worth using for rich results.
+- **Schema still reaches AI answers indirectly.** Google's Zurich slides showed markup flowing into indexed entities, which AI Overviews and AI Mode then use.
+- **Legal clicks are moving.** In one study of 94 law firm websites, clicks from practice-area searches fell 35.8% year over year while searches for firm names stayed flat.
+- **Two old tactics are dead.** FAQ rich results stopped appearing on May 7, 2026, and review stars from your own site have not shown for businesses since 2019.
+- **Use LegalService, not Attorney.** Schema.org marks the Attorney type as deprecated in favor of LegalService.
+
+## What changed for law firms in 2026
+
+### AI answers took the informational legal clicks
+
+The widely shared figure is that about 78% of legal searches trigger an AI Overview. Treat it with care: it comes mostly from vendor analyses and varies a lot by query type. Ahrefs' analysis of 146 million results pages, cited in 5W's Legal AI Visibility Report, put the share at 23.6% of all legal queries, but 57.9% of question-style legal queries. The pattern is consistent across studies: questions like "how long do I have to file a personal injury claim" get an AI answer, while searches for a firm's name mostly do not.
+
+The click data shows the same split. MLT Digital compared June to August 2026 with the same months of 2025 across law firm websites in the UK and Ireland. Clicks from practice-area searches fell 35.8%. Clicks from searches for a firm's name rose 0.2%. Of 75 high-volume legal searches the agency tracks, 49 now show an AI Overview.
+
+Those are UK and Irish firms, and one agency's client base, so read it as a direction rather than a forecast for your firm. But the direction matches what US firms report: people who only know their legal problem now often get an answer before they reach a firm's site.
+
+### AI answers lean on directories
+
+When AI answers do name law firms, they mostly cite legal directories. Haute Lawyer Network and 5W's April 2026 audit found that about seven directory properties (Chambers, Legal 500, Super Lawyers, Best Lawyers, Martindale, Avvo and Justia) accounted for the large majority of citations across "best lawyer in [city]" style queries. Individual firm websites appeared below them.
+
+That has a practical consequence for schema. If an AI answer pulls your firm's details from directories, your own site's data needs to agree with them: the same firm name, address, phone number and attorney names. Structured data is the most precise way to state those facts on your own site.
+
+### Google made its position on schema clear
+
+Two things happened in 2026 that point in different directions, and both are true.
+
+First, Google's guide to generative AI features says structured data "isn't required for generative AI search, and there's no special schema.org markup you need to add." It lists overfocusing on structured data among the things site owners don't need to worry about, alongside llms.txt files and splitting content into chunks.
+
+Second, Google's own Zurich slides showed markup feeding the indexed entities that AI Overviews and AI Mode draw on. One slide was titled "Good SEO is still good GEO", and argued that accurate structured data is the base for both classic search and AI Mode.
+
+The way to reconcile them: schema is not a separate AI tactic, and adding more of it will not get you cited. Accurate schema helps Google understand your firm correctly, and everything Google shows, AI answers included, starts from that understanding.
+
+### FAQ rich results are gone
+
+As of May 7, 2026, FAQ rich results no longer appear in Google Search. Google had already limited them to well-known government and health sites in August 2023. Many law firm sites still carry FAQ markup on every practice page because a template added it years ago. It does no harm and you don't need to remove it, but it no longer earns the expandable questions in search results.
+
+## What LegalService schema does in 2027
+
+With rich results shrinking, the value of law firm schema comes down to three jobs:
+
+1. **It identifies the firm as one entity.** Name, logo, offices, phone numbers and profiles on other sites, stated in a form machines read without guessing.
+2. **It connects the pieces.** Which attorneys work at which office, and which practice areas the firm offers where.
+3. **It still qualifies pages for the rich results that remain,** such as breadcrumbs, and supports local business details in Google's results.
+
+What it does not do: rank a weak page, put you in an AI Overview on its own, or show review stars from testimonials on your own site.
+
+## The schema a law firm actually needs
+
+Most firms need five types. All examples below use a fictional firm. Replace every value with your firm's real details, and make sure each one also appears on the page in visible text.
+
+### 1. LegalService for each office
+
+Use one LegalService block per office, on that office's page (or the homepage for a single-office firm). Don't list five addresses inside one block.
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "@id": "https://www.examplelaw.com/offices/austin#office",
+  "name": "Example Law Group, Austin",
+  "url": "https://www.examplelaw.com/offices/austin",
+  "logo": "https://www.examplelaw.com/logo.png",
+  "image": "https://www.examplelaw.com/images/austin-office.jpg",
+  "telephone": "+1-512-555-0100",
+  "email": "austin@examplelaw.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "100 Congress Ave, Suite 1200",
+    "addressLocality": "Austin",
+    "addressRegion": "TX",
+    "postalCode": "78701",
+    "addressCountry": "US"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 30.2655, "longitude": -97.7432 },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "opens": "08:30",
+    "closes": "17:30"
+  }],
+  "areaServed": [
+    { "@type": "City", "name": "Austin" },
+    { "@type": "AdministrativeArea", "name": "Travis County" }
+  ],
+  "knowsAbout": ["Personal injury law", "Car accident claims", "Wrongful death"],
+  "parentOrganization": { "@id": "https://www.examplelaw.com/#firm" },
+  "sameAs": [
+    "https://www.google.com/maps?cid=0000000000000000000",
+    "https://www.avvo.com/attorneys/example",
+    "https://www.justia.com/lawyers/example",
+    "https://www.linkedin.com/company/example-law-group"
+  ]
+}
+```
+
+The `sameAs` list matters more than it looks. It ties your site to the directory and profile pages that AI answers already cite.
+
+### 2. The firm itself, on the homepage
+
+For a multi-office firm, describe the firm once on the homepage and give it a stable `@id`, so every office can point back to it.
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "@id": "https://www.examplelaw.com/#firm",
+  "name": "Example Law Group",
+  "url": "https://www.examplelaw.com/",
+  "logo": "https://www.examplelaw.com/logo.png",
+  "telephone": "+1-512-555-0100",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "100 Congress Ave, Suite 1200",
+    "addressLocality": "Austin",
+    "addressRegion": "TX",
+    "postalCode": "78701",
+    "addressCountry": "US"
+  },
+  "department": [
+    { "@id": "https://www.examplelaw.com/offices/austin#office" },
+    { "@id": "https://www.examplelaw.com/offices/dallas#office" }
+  ]
+}
+```
+
+Add a separate `WebSite` block with your firm's name so Google shows the right site name in results.
+
+### 3. Person for each attorney
+
+Attorney bio pages are where legal schema is most often missing. A clear Person entity links each lawyer to the firm, their bar admission and their profiles elsewhere.
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.examplelaw.com/attorneys/jane-doe#person",
+  "name": "Jane Doe",
+  "jobTitle": "Managing Partner",
+  "url": "https://www.examplelaw.com/attorneys/jane-doe",
+  "image": "https://www.examplelaw.com/images/jane-doe.jpg",
+  "worksFor": { "@id": "https://www.examplelaw.com/#firm" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "The University of Texas School of Law" },
+  "hasCredential": {
+    "@type": "EducationalOccupationalCredential",
+    "credentialCategory": "license",
+    "name": "Admitted to the State Bar of Texas",
+    "recognizedBy": { "@type": "Organization", "name": "State Bar of Texas" }
+  },
+  "knowsAbout": ["Personal injury law", "Trucking accident litigation"],
+  "sameAs": [
+    "https://www.texasbar.com/attorneys/member.cfm?id=00000",
+    "https://www.linkedin.com/in/janedoe"
+  ]
+}
+```
+
+Linking the state bar profile in `sameAs` is the strongest trust signal you can give: it is an official, independent record that the person is a licensed lawyer.
+
+### 4. Service for each practice area
+
+On each practice area page, describe the service and who provides it.
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Car Accident Lawyer in Austin",
+  "serviceType": "Personal injury legal representation",
+  "provider": { "@id": "https://www.examplelaw.com/offices/austin#office" },
+  "areaServed": { "@type": "City", "name": "Austin" },
+  "url": "https://www.examplelaw.com/practice-areas/car-accidents"
+}
+```
+
+### 5. BreadcrumbList on every inner page
+
+Breadcrumbs are still a supported rich result, and they show Google how your practice areas, offices and attorneys fit together. Most modern site frameworks can generate them automatically from the URL structure.
+
+## What to drop in 2027
+
+- **The Attorney type.** Schema.org marks it deprecated because LegalService is more inclusive and less ambiguous. Old plugins still output it, so check your source.
+- **Review stars from your own testimonials.** Since 2019, Google has not shown review rich results for a business's reviews of itself, including reviews pulled in through a widget. Your testimonials are still worth showing to visitors; just don't expect stars in search.
+- **FAQ markup as a ranking tactic.** Keep it where a page genuinely answers questions if you like, but the rich result is gone.
+- **"AI-only" files and markup.** Google says it doesn't use llms.txt files and has no special markup for AI features.
+- **Claims you couldn't print in an ad.** Structured data is part of your public marketing. A `description` that calls the firm "the best" or an attorney a "specialist" is subject to the same state bar advertising rules as the rest of your site.
+
+## Five mistakes we see on law firm sites
+
+1. **Markup that doesn't match the page.** Google's rule is simple: everything in the markup should also be visible on the page. An office address only in the JSON-LD is a red flag.
+2. **Details that disagree with Google Business Profile and directories.** "Suite 1200" on the site, "Ste. 1200" on Avvo and an old phone number on Justia tell machines these might be different firms. Pick one format and use it everywhere.
+3. **One block with every office crammed in.** Each office should be its own entity on its own page.
+4. **Schema injected only by JavaScript.** If your site builds pages in the browser, Google has to render the page before it sees your markup. Server-rendered markup is read on the first pass. We covered why this matters in [AI website builders vs real developers](/blog/ai-website-builders-vs-developers-2026).
+5. **Attorney pages with no Person markup at all.** These pages carry the most trust signals on a law firm site and are the most often skipped.
+
+## How to test it
+
+1. **Google's Rich Results Test** shows which rich results a page qualifies for and flags errors.
+2. **The Schema Markup Validator** at validator.schema.org checks every type, including ones Google doesn't show as rich results, like Person and Service.
+3. **URL Inspection in Search Console** confirms Google can fetch the live page and see the markup.
+4. **Check your generative AI setting.** Google's guidance says a site must be included in "Search generative AI features" in Search Console to be eligible to appear in those features. Make sure it's on unless you've decided otherwise.
+
+## What this means for your firm
+
+Schema won't rescue a thin practice page, and it won't put you in an AI Overview by itself. What it does is make your firm unambiguous: one name, the right offices, real attorneys with verifiable bar records, and practice areas tied to the places you serve. As more legal searches end in an AI answer built from Google's index and the big directories, being described clearly and consistently in all of them is what keeps your firm in the picture.
+
+Practice pages still do the heavy lifting. When we rebuilt one law firm's practice area pages, its target terms reached Google's top three, organic traffic grew from 480 to over 2,100 visits a month, and consultation requests went from about 3 to 22 a month. You can read [how we did it](/case-studies/law-firm-service-pages).
+
+If you're not sure what your site's markup says about your firm, [book a free 30-minute call](/book-a-call). We'll check it with you and tell you honestly what's worth fixing. See also how we work with [law firms](/who-we-help/law-firms) and our [web development service](/services/web-development).
+
+## Frequently Asked Questions
+
+### What is LegalService schema?
+
+LegalService is the schema.org type for businesses that provide legal services, advice and representation, such as law firms. It is a type of LocalBusiness, so it supports an address, phone number, opening hours, service area and links to profiles on other sites.
+
+### Should I use Attorney or LegalService schema?
+
+Use LegalService for the firm or office, and Person for individual lawyers. Schema.org marks the Attorney type as deprecated because LegalService is more inclusive and less ambiguous.
+
+### Does schema markup help law firms appear in AI Overviews?
+
+Not directly. Google says structured data isn't required for its generative AI features and there's no special markup for them. But Google's own slides from December 2026 show structured data feeding the indexed entities that AI Overviews and AI Mode use, so accurate markup helps Google describe your firm correctly.
+
+### Can I show review stars from my own website?
+
+No. Since 2019, Google doesn't display review rich results for LocalBusiness or Organization pages when the business controls the reviews, including testimonials and reviews embedded through a widget. Stars from Google reviews still appear in your Business Profile.
+
+### Should I remove FAQ schema from my law firm site?
+
+You don't need to. FAQ rich results stopped appearing on May 7, 2026, but FAQPage is still valid markup and Google says it causes no problems. Just don't rely on it for visibility.
+
+## Sources
+
+- Google Search Central, "Optimizing your website for generative AI features on Google Search" (updated December 2, 2026)
+- Search Engine Journal, "Google Explains Where Structured Data Fits In AI Mode" (December 4, 2026)
+- Legal Futures and MLT Digital, "Search Has Moved. Has Your Firm?" (November 11, 2026)
+- 5W, Legal AI Visibility Report 2026, citing Ahrefs' analysis of 146 million SERPs
+- Haute Lawyer Network and 5W, AI Visibility Report Q2 2026
+- Google Search Central Blog, "Making review rich results more helpful" (September 16, 2019)
+- Search Engine Roundtable and Search Engine Journal on the removal of FAQ rich results (May 2026)
+- Schema.org type definitions for LegalService, Attorney and ProfessionalService
