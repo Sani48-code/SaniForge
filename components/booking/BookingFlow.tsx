@@ -16,6 +16,7 @@ function trackEvent(event: string, params: Record<string, unknown> = {}) {
 type FormState = {
   fullName: string;
   email: string;
+  phone: string;
   websiteUrl: string;
   service: string;
   budget: string;
@@ -26,6 +27,7 @@ type FormState = {
 const initial: FormState = {
   fullName: "",
   email: "",
+  phone: "",
   websiteUrl: "",
   service: "",
   budget: "",
@@ -150,6 +152,10 @@ export default function BookingFlow() {
     const next: LeadErrors = {};
     if (form.fullName.trim().length < 2) next.fullName = "Please enter your full name.";
     if (!EMAIL_RE.test(form.email.trim())) next.email = "Please enter a valid email address.";
+    const phoneDigits = form.phone.replace(/\D/g, "");
+    if (!/^\+?[\d\s().-]+$/.test(form.phone.trim()) || phoneDigits.length < 7 || phoneDigits.length > 15) {
+      next.phone = "Please enter a valid phone or WhatsApp number, with country code.";
+    }
     if (!form.service) next.service = "Please choose a service.";
     if (form.projectDetails.trim().length < 10) next.projectDetails = "Please add a few details about your project (at least 10 characters).";
     setErrors(next);
@@ -221,9 +227,14 @@ export default function BookingFlow() {
         </Field>
       </div>
 
-      <Field id="websiteUrl" label="Website URL" optional error={errors.websiteUrl}>
-        <input id="websiteUrl" name="websiteUrl" type="text" inputMode="url" autoComplete="url" maxLength={300} value={form.websiteUrl} onChange={(e) => set("websiteUrl", e.target.value)} aria-invalid={!!errors.websiteUrl} aria-describedby={errors.websiteUrl ? "websiteUrl-error" : undefined} className={inputClass} placeholder="yourcompany.com" />
-      </Field>
+      <div className="grid gap-5 sm:grid-cols-2">
+        <Field id="phone" label="Phone / WhatsApp" error={errors.phone}>
+          <input id="phone" name="phone" type="tel" inputMode="tel" autoComplete="tel" maxLength={30} required value={form.phone} onChange={(e) => set("phone", e.target.value)} aria-invalid={!!errors.phone} aria-describedby={errors.phone ? "phone-error" : undefined} className={inputClass} placeholder="+1 555 123 4567" />
+        </Field>
+        <Field id="websiteUrl" label="Website URL" optional error={errors.websiteUrl}>
+          <input id="websiteUrl" name="websiteUrl" type="text" inputMode="url" autoComplete="url" maxLength={300} value={form.websiteUrl} onChange={(e) => set("websiteUrl", e.target.value)} aria-invalid={!!errors.websiteUrl} aria-describedby={errors.websiteUrl ? "websiteUrl-error" : undefined} className={inputClass} placeholder="yourcompany.com" />
+        </Field>
+      </div>
 
       <div className="grid gap-5 sm:grid-cols-2">
         <Field id="service" label="Service required" error={errors.service}>

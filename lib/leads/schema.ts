@@ -11,6 +11,7 @@ export const BUDGETS = ["Under $500", "$500 – $2,000", "$2,000 – $5,000", "$
 export type LeadInput = {
   fullName: string;
   email: string;
+  phone: string;
   websiteUrl: string | null;
   service: (typeof SERVICES)[number];
   budget: (typeof BUDGETS)[number] | null;
@@ -18,7 +19,7 @@ export type LeadInput = {
 };
 
 export type LeadErrors = Partial<
-  Record<"fullName" | "email" | "websiteUrl" | "service" | "budget" | "projectDetails", string>
+  Record<"fullName" | "email" | "phone" | "websiteUrl" | "service" | "budget" | "projectDetails", string>
 >;
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -54,6 +55,13 @@ export function validateLead(
   const email = clean(data.email, 254).toLowerCase();
   if (!EMAIL_RE.test(email) || email.length > 254) errors.email = "Please enter a valid email address.";
 
+  // Phone or WhatsApp number: digits with optional +, spaces, dashes, dots and brackets; 7 to 15 digits.
+  const phone = clean(data.phone, 30);
+  const phoneDigits = phone.replace(/\D/g, "");
+  if (!/^\+?[\d\s().-]+$/.test(phone) || phoneDigits.length < 7 || phoneDigits.length > 15) {
+    errors.phone = "Please enter a valid phone or WhatsApp number, with country code.";
+  }
+
   let websiteUrl: string | null = null;
   const websiteRaw = clean(data.websiteUrl, 300);
   if (websiteRaw) {
@@ -79,5 +87,5 @@ export function validateLead(
   }
 
   if (Object.keys(errors).length) return { ok: false, errors };
-  return { ok: true, value: { fullName, email, websiteUrl, service, budget, projectDetails } };
+  return { ok: true, value: { fullName, email, phone, websiteUrl, service, budget, projectDetails } };
 }

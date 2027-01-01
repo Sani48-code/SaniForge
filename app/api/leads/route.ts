@@ -4,6 +4,7 @@ import { createAdminClient } from "@/lib/supabase/server";
 import { validateLead } from "@/lib/leads/schema";
 import { rateLimit } from "@/lib/rate-limit";
 import { sendLeadEmails } from "@/lib/email";
+import { sendLeadTelegram } from "@/lib/notify/telegram";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -81,6 +82,7 @@ export async function POST(req: NextRequest) {
   const { error } = await supabase.from("leads").insert({
     full_name: lead.fullName,
     email: lead.email,
+    phone: lead.phone,
     website_url: lead.websiteUrl,
     service: lead.service,
     budget: lead.budget,
@@ -93,7 +95,10 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: "We couldn't save your details. Please try again." }, { status: 500 });
   }
 
-  // The lead is already saved; an email failure must never affect the response.
-  const emails = await sendLeadEmails(lead).catch(() => ({ sent: false }));
+  // The lead is already saved; an email or Telegram failure must never affect the response.
+  const [emails] = await Promise.all([
+    sendLeadEmails(lead).catch(() => ({ sent: false })),
+    sendLeadTelegram(lead).catch(() => false),
+  ]);
   return NextResponse.json({ ok: true, emailed: emails.sent });
 }

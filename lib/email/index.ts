@@ -61,8 +61,8 @@ export async function sendLeadEmails(lead: LeadInput): Promise<{ sent: boolean }
       to: notifyTo,
       replyTo: lead.email,
       subject: `New lead: ${lead.fullName} (${lead.service})`,
-      text: `Name: ${lead.fullName}\nEmail: ${lead.email}\nWebsite: ${lead.websiteUrl ?? "-"}\nService: ${lead.service}\nBudget: ${lead.budget ?? "-"}\n\n${lead.projectDetails}`,
-      html: `<p><b>Name:</b> ${esc(lead.fullName)}<br><b>Email:</b> ${esc(lead.email)}<br><b>Website:</b> ${esc(lead.websiteUrl ?? "-")}<br><b>Service:</b> ${esc(lead.service)}<br><b>Budget:</b> ${esc(lead.budget ?? "-")}</p><p style="white-space:pre-wrap">${esc(lead.projectDetails)}</p>`,
+      text: `Name: ${lead.fullName}\nEmail: ${lead.email}\nPhone: ${lead.phone}\nWebsite: ${lead.websiteUrl ?? "-"}\nService: ${lead.service}\nBudget: ${lead.budget ?? "-"}\n\n${lead.projectDetails}`,
+      html: `<p><b>Name:</b> ${esc(lead.fullName)}<br><b>Email:</b> ${esc(lead.email)}<br><b>Phone:</b> ${esc(lead.phone)}<br><b>Website:</b> ${esc(lead.websiteUrl ?? "-")}<br><b>Service:</b> ${esc(lead.service)}<br><b>Budget:</b> ${esc(lead.budget ?? "-")}</p><p style="white-space:pre-wrap">${esc(lead.projectDetails)}</p>`,
     }),
   ]);
   return { sent: ack && notify };
